@@ -1,0 +1,23 @@
+{
+    "best_model": "Logistic_Regression",
+    "run_id": "60e11540956f49eb8e8b9b9c3f768da2",
+    "model_uri": "models:/m-f9c44390d8d641eead9d7d1111a1c848",
+    "selection_metric": "cv_roc_auc_mean",
+    "cv_roc_auc": 0.7875224109729537,
+    "test_samples": 1000,
+    "test_accuracy": 0.714,
+    "test_precision": 0.6991643454038997,
+    "test_recall": 0.585081585081585,
+    "test_f1": 0.6370558375634517,
+    "test_roc_auc": 0.7766565017002846,
+    "confusion_matrix": [
+        [
+            463,
+            108
+        ],
+        [
+            178,
+            251
+        ]
+    ]
+}
