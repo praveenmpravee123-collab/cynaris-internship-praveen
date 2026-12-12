@@ -1,0 +1,5 @@
+Metric,Value
+MAE,834.23
+RMSE,1066.66
+MAPE (%),2.78
+Prediction Interval Coverage (%),91.11
