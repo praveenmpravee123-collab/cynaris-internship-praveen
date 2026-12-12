@@ -1,0 +1,598 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc 3.14" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>Milestone 4 - Dashboard v1 and Review</title>
+  <style>
+    /* Default styles provided by pandoc.
+    ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+    */
+    html {
+      color: #1a1a1a;
+      color: light-dark(#1a1a1a, #fdfdfd);
+      background-color: #fdfdfd;
+      background-color: light-dark(#fdfdfd, #1a1a1a);
+      color-scheme: light dark;
+    }
+    body {
+      margin: 0 auto;
+      max-width: 36em;
+      padding-left: 50px;
+      padding-right: 50px;
+      padding-top: 50px;
+      padding-bottom: 50px;
+      hyphens: auto;
+      overflow-wrap: break-word;
+      text-rendering: optimizeLegibility;
+      font-kerning: normal;
+    }
+    @media (max-width: 600px) {
+      body {
+        font-size: 0.9em;
+        padding: 12px;
+      }
+      h1 {
+        font-size: 1.8em;
+      }
+    }
+    p {
+      margin: 1em 0;
+    }
+    a, a:visited {
+      color: inherit;
+    }
+    img {
+      max-width: 100%;
+    }
+    svg {
+      height: auto;
+      max-width: 100%;
+    }
+    h1, h2, h3, h4, h5, h6 {
+      margin-top: 1.4em;
+    }
+    h5, h6 {
+      font-size: 1em;
+      font-style: italic;
+    }
+    h6 {
+      font-weight: normal;
+    }
+    ol, ul {
+      padding-left: 1.7em;
+      margin-top: 1em;
+    }
+    li > ol, li > ul {
+      margin-top: 0;
+    }
+    blockquote {
+      margin: 1em 0 1em 1.7em;
+      padding-left: 1em;
+      border-left: 2px solid;
+      border-color: #e6e6e6;
+      border-color: light-dark(#e6e6e6, #4c4c4c);
+      color: #606060;
+      color: light-dark(#606060, #b6b6b6);
+    }
+    code {
+      white-space: pre-wrap;
+      font-family: Menlo, Monaco, Consolas, 'Lucida Console', monospace;
+      font-size: 85%;
+      margin: 0;
+      hyphens: manual;
+    }
+    pre {
+      margin: 1em 0;
+      overflow: auto;
+    }
+    pre code {
+      padding: 0;
+      overflow: visible;
+      overflow-wrap: normal;
+    }
+    .sourceCode {
+     background-color: transparent;
+     overflow: visible;
+    }
+    hr {
+      border: none;
+      border-top: 1px solid currentColor;
+      height: 1px;
+      margin: 1em 0;
+    }
+    table {
+      margin: 1em 0;
+      border-collapse: collapse;
+      width: 100%;
+      overflow-x: auto;
+      display: block;
+      font-variant-numeric: lining-nums tabular-nums;
+    }
+    table caption {
+      margin-bottom: 0.75em;
+    }
+    tbody {
+      margin-top: 0.5em;
+      border-top: 1px solid currentColor;
+      border-bottom: 1px solid currentColor;
+    }
+    th {
+      border-top: 1px solid currentColor;
+      padding: 0.25em 0.5em 0.25em 0.5em;
+    }
+    td {
+      padding: 0.125em 0.5em 0.25em 0.5em;
+    }
+    header {
+      margin-bottom: 4em;
+      text-align: center;
+    }
+    #TOC li {
+      list-style: none;
+    }
+    #TOC ul {
+      padding-left: 1.3em;
+    }
+    #TOC > ul {
+      padding-left: 0;
+    }
+    #TOC a:not(:hover) {
+      text-decoration: none;
+    }
+    span.smallcaps{font-variant: small-caps;}
+    em, em em em, em em em em em {
+      font-style: italic;
+    }
+    em em, em em em em {
+      font-style: normal;
+    }
+    div.columns{display: flex; gap: 1.5em;}
+    div.column{flex: auto;}
+    @media screen {
+    div.columns{gap: min(4vw, 1.5em);}
+    div.column{overflow-x: auto;}
+    }
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    /* The extra [class] is a hack that increases specificity enough to
+       override a similar rule in reveal.js */
+    ul.task-list[class]{list-style: none;}
+    ul.task-list li input[type="checkbox"] {
+      font-size: inherit;
+      width: 0.8em;
+      margin: 0 0.8em 0.2em -1.6em;
+      vertical-align: middle;
+    }
+    @media print {
+      html {
+        color-scheme: light only;
+      }
+      html, body, pre, code {
+        background-color: transparent;
+      }
+      body, a, a:visited, blockquote {
+        color: black;
+      }
+      pre, code {
+        padding: 0;
+      }
+      p, h2, h3 {
+        orphans: 3;
+        widows: 3;
+      }
+      h2, h3, h4 {
+        page-break-after: avoid;
+      }
+    }  </style>
+</head>
+<body>
+<header id="title-block-header">
+<h1 class="title">Milestone 4 - Dashboard v1 and Review</h1>
+</header>
+<h1 id="milestone-4-dashboard-v1-and-review">Milestone 4 – Dashboard v1
+and Review</h1>
+<h2
+id="meesho-supply-chain-analytics-supplier-performance-analytics">Meesho
+Supply Chain Analytics – Supplier Performance Analytics</h2>
+<p><strong>Prepared by:</strong> Praveen Kumar M<br />
+<strong>Role:</strong> Data Analyst Intern<br />
+<strong>Organization:</strong> Cynaris Solutions Pvt. Ltd.<br />
+<strong>Date:</strong> 12 December 2026</p>
+<h2 id="executive-summary">1. Executive Summary</h2>
+<p>This milestone focuses on developing an interactive Power BI
+dashboard to monitor supplier performance, delivery reliability, product
+quality, and lead time efficiency.</p>
+<p>The dashboard analyzes 110 purchase orders across 10 suppliers and
+five product categories, covering April 2025 to September 2026.</p>
+<h2 id="data-preparation-and-modelling">2. Data Preparation and
+Modelling</h2>
+<ul>
+<li>Prepared a dashboard-ready dataset containing 110 records and 31
+columns.</li>
+<li>Verified zero missing values and duplicate records.</li>
+<li>Created a dedicated date dimension table.</li>
+<li>Established an active one-to-many relationship between the date
+table and supplier performance data.</li>
+<li>Developed DAX measures for business KPIs and performance
+monitoring.</li>
+</ul>
+<h2 id="key-performance-indicators">3. Key Performance Indicators</h2>
+<table>
+<thead>
+<tr>
+<th>KPI</th>
+<th style="text-align: right;">Result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Total Purchase Orders</td>
+<td style="text-align: right;">110</td>
+</tr>
+<tr>
+<td>OTIF Rate</td>
+<td style="text-align: right;">70.00%</td>
+</tr>
+<tr>
+<td>OTIF Target</td>
+<td style="text-align: right;">85.00%</td>
+</tr>
+<tr>
+<td>OTIF Performance Gap</td>
+<td style="text-align: right;">-15 percentage points</td>
+</tr>
+<tr>
+<td>Average Defect Rate</td>
+<td style="text-align: right;">0.56%</td>
+</tr>
+<tr>
+<td>Average Lead Time</td>
+<td style="text-align: right;">1.89 days</td>
+</tr>
+<tr>
+<td>Average Delivery Delay</td>
+<td style="text-align: right;">0.34 days</td>
+</tr>
+<tr>
+<td>Total Suppliers</td>
+<td style="text-align: right;">10</td>
+</tr>
+<tr>
+<td>Successful OTIF Orders</td>
+<td style="text-align: right;">77</td>
+</tr>
+<tr>
+<td>Failed OTIF Orders</td>
+<td style="text-align: right;">33</td>
+</tr>
+</tbody>
+</table>
+<p>Average delivery delay represents the signed difference between
+actual and committed delivery dates.</p>
+<h2 id="dashboard-development">4. Dashboard Development</h2>
+<h3 id="page-1-supplier-performance-overview">Page 1 – Supplier
+Performance Overview</h3>
+<ul>
+<li>Six primary KPI cards.</li>
+<li>Supplier-wise OTIF performance.</li>
+<li>Monthly OTIF trend.</li>
+<li>Product category OTIF comparison.</li>
+<li>Supplier tier distribution.</li>
+<li>Delivery status distribution.</li>
+<li>Supplier and product category slicers.</li>
+<li>Conditional performance alerts based on the 85% OTIF target.</li>
+</ul>
+<h3 id="page-2-supplier-detailed-analysis">Page 2 – Supplier Detailed
+Analysis</h3>
+<ul>
+<li>Supplier-wise defect rate analysis.</li>
+<li>Supplier-wise lead time analysis.</li>
+<li>Detailed supplier performance scorecard.</li>
+<li>Supplier tier classification.</li>
+<li>Sample size reliability indicators.</li>
+<li>Conditional OTIF formatting.</li>
+</ul>
+<h2 id="interactive-functionality">5. Interactive Functionality</h2>
+<p>The dashboard supports a three-level drill-down hierarchy:</p>
+<p><strong>Supplier → Product Category → Month</strong></p>
+<p>Supplier and product category slicers were tested successfully. KPI
+cards and associated visuals responded to the selected filters.</p>
+<p>The dashboard was reset to its unfiltered state before PDF
+export.</p>
+<h2 id="supplier-performance-classification">6. Supplier Performance
+Classification</h2>
+<table>
+<thead>
+<tr>
+<th>Tier</th>
+<th>OTIF Criteria</th>
+<th style="text-align: right;">Suppliers</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A</td>
+<td>85% and above</td>
+<td style="text-align: right;">4</td>
+</tr>
+<tr>
+<td>B</td>
+<td>70% to below 85%</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>C</td>
+<td>Below 70%</td>
+<td style="text-align: right;">5</td>
+</tr>
+</tbody>
+</table>
+<p>The classification thresholds were defined for this analysis.</p>
+<p>Five suppliers have only three purchase orders each and are flagged
+as limited samples. Their performance should be interpreted
+cautiously.</p>
+<h2 id="key-business-findings">7. Key Business Findings</h2>
+<ul>
+<li>Overall OTIF performance is 70%, which is 15 percentage points below
+the target.</li>
+<li>Four suppliers meet the OTIF target, while six suppliers fall below
+it.</li>
+<li>FMCG achieves the highest category OTIF rate at 95.45%.</li>
+<li>Home &amp; Kitchen records the lowest category OTIF rate at
+50%.</li>
+<li>Supplier S008 records the highest average defect rate at 2.17%.</li>
+<li>Supplier S003 records the highest average lead time at 3.63
+days.</li>
+<li>Delivery distribution consists of 76 on-time, 32 delayed, and two
+early deliveries.</li>
+</ul>
+<h2 id="manual-otif-verification">8. Manual OTIF Verification</h2>
+<p>Three purchase orders were independently verified using delivery
+dates and quantities.</p>
+<table>
+<thead>
+<tr>
+<th>Purchase Order</th>
+<th style="text-align: right;">Stored OTIF</th>
+<th style="text-align: right;">Manual OTIF</th>
+<th>Status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>PO-2025-0001</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">1</td>
+<td>PASS</td>
+</tr>
+<tr>
+<td>PO-2025-0002</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+<td>PASS</td>
+</tr>
+<tr>
+<td>PO-2025-0008</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+<td>PASS</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Validation Results:</strong></p>
+<ul>
+<li>Total samples: 3</li>
+<li>Passed: 3</li>
+<li>Failed: 0</li>
+<li>Success rate: 100%</li>
+</ul>
+<p>All manually verified results matched the original and calculated
+OTIF values.</p>
+<h2 id="dashboard-performance-testing">9. Dashboard Performance
+Testing</h2>
+<p>Power BI Performance Analyzer and manual stopwatch measurements were
+used to evaluate dashboard responsiveness.</p>
+<table>
+<colgroup>
+<col style="width: 54%" />
+<col style="width: 29%" />
+<col style="width: 16%" />
+</colgroup>
+<thead>
+<tr>
+<th>Performance Test</th>
+<th style="text-align: right;">Observed Duration</th>
+<th>Status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Overview page – slowest visual</td>
+<td style="text-align: right;">497 ms</td>
+<td>PASS</td>
+</tr>
+<tr>
+<td>Detailed analysis – slowest visual</td>
+<td style="text-align: right;">267 ms</td>
+<td>PASS</td>
+</tr>
+<tr>
+<td>Warm page navigation</td>
+<td style="text-align: right;">Approximately 1 second</td>
+<td>PASS</td>
+</tr>
+<tr>
+<td>Cold-start application and report loading</td>
+<td style="text-align: right;">16.96 seconds</td>
+<td>Above target</td>
+</tr>
+</tbody>
+</table>
+<p>All 20 individual visual refresh durations were below five
+seconds.</p>
+<p>Warm page navigation met the five-second target. However, cold-start
+loading exceeded the target because the measurement included Power BI
+application startup and report initialization.</p>
+<p>Individual visual refresh durations should not be interpreted as
+total page loading times.</p>
+<h2 id="dashboard-self-review">10. Dashboard Self-Review</h2>
+<p>A preliminary self-review was conducted to assess dashboard
+quality.</p>
+<table>
+<thead>
+<tr>
+<th>Review Criteria</th>
+<th>Result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>KPI accuracy</td>
+<td>PASS</td>
+</tr>
+<tr>
+<td>Dashboard readability</td>
+<td>PASS</td>
+</tr>
+<tr>
+<td>Consistent colour scheme</td>
+<td>PASS</td>
+</tr>
+<tr>
+<td>OTIF target visibility</td>
+<td>PASS</td>
+</tr>
+<tr>
+<td>Interactive slicers</td>
+<td>PASS</td>
+</tr>
+<tr>
+<td>Drill-down functionality</td>
+<td>PASS</td>
+</tr>
+<tr>
+<td>Supplier scorecard completeness</td>
+<td>PASS</td>
+</tr>
+<tr>
+<td>Manual OTIF verification</td>
+<td>PASS</td>
+</tr>
+<tr>
+<td>PDF export completeness</td>
+<td>PASS</td>
+</tr>
+</tbody>
+</table>
+<p>Both dashboard pages were successfully exported and visually
+inspected.</p>
+<p>This self-review does not constitute an independent peer review.</p>
+<h2 id="proposed-revision-list">11. Proposed Revision List</h2>
+<table>
+<colgroup>
+<col style="width: 76%" />
+<col style="width: 11%" />
+<col style="width: 11%" />
+</colgroup>
+<thead>
+<tr>
+<th>Revision</th>
+<th>Priority</th>
+<th>Status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Improve cold-start loading performance</td>
+<td>Medium</td>
+<td>Proposed</td>
+</tr>
+<tr>
+<td>Improve supplier sample size coverage</td>
+<td>High</td>
+<td>Proposed</td>
+</tr>
+<tr>
+<td>Obtain independent peer feedback</td>
+<td>High</td>
+<td>Pending</td>
+</tr>
+<tr>
+<td>Publish to an authorized Power BI workspace</td>
+<td>High</td>
+<td>Pending</td>
+</tr>
+<tr>
+<td>Incorporate mentor feedback into the final dashboard</td>
+<td>High</td>
+<td>Pending</td>
+</tr>
+</tbody>
+</table>
+<h2 id="publishing-and-peer-review-status">12. Publishing and Peer
+Review Status</h2>
+<p>The dashboard has been completed and saved locally in Power BI
+Desktop.</p>
+<p>Online publishing requires access to an authorized Microsoft work or
+school account, which is currently unavailable.</p>
+<p>An alternative submission approach using a dashboard PDF and
+self-review has been communicated to the mentor through WhatsApp.
+Approval is pending.</p>
+<p>Independent peer review and online publishing have not yet been
+completed.</p>
+<h2 id="deliverables">13. Deliverables</h2>
+<table>
+<thead>
+<tr>
+<th>Deliverable</th>
+<th>Status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>supplier_performance_data.csv</td>
+<td>Completed</td>
+</tr>
+<tr>
+<td>Supplier_Performance_Dashboard_v1.pbix</td>
+<td>Completed</td>
+</tr>
+<tr>
+<td>Supplier_Performance_Dashboard_v1.pdf</td>
+<td>Completed</td>
+</tr>
+<tr>
+<td>data_profiling.ipynb</td>
+<td>Updated</td>
+</tr>
+<tr>
+<td>Milestone_4_Report.md</td>
+<td>Prepared</td>
+</tr>
+</tbody>
+</table>
+<p>The PDF provides a static dashboard preview. Interactive filtering
+and drill-down functionality remain available in the original Power BI
+report.</p>
+<h2 id="limitations">14. Limitations</h2>
+<ul>
+<li>The dataset contains only 110 purchase orders.</li>
+<li>Five suppliers have limited sample sizes.</li>
+<li>September 2026 represents a partial reporting month.</li>
+<li>Cold-start loading exceeded five seconds.</li>
+<li>PDF exports do not support interactive functionality.</li>
+<li>Online publishing and independent peer review remain pending.</li>
+</ul>
+<h2 id="conclusion">15. Conclusion</h2>
+<p>The first version of the supplier performance dashboard has been
+successfully developed, tested, and exported.</p>
+<p>The dashboard provides actionable insights into supplier reliability,
+product quality, delivery performance, and operational efficiency.</p>
+<p>The completed dashboard establishes a foundation for Milestone 5,
+which will focus on final dashboard refinement and strategic business
+recommendations.</p>
+<p>Final acceptance of the alternative submission approach remains
+subject to mentor approval.</p>
+</body>
+</html>
