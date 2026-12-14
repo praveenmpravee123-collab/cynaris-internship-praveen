@@ -1,0 +1,3 @@
+Model,MAE,RMSE,MAPE (%)
+"ARIMA(1,1,1)",1706.89,2032.35,7.0
+Seasonal Naive,3355.24,3415.35,14.3
