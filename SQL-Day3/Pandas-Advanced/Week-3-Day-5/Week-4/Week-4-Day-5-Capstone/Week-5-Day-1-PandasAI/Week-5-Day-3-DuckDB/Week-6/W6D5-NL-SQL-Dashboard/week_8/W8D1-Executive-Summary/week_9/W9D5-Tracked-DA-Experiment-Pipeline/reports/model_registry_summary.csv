@@ -1,0 +1,4 @@
+model,version,alias,run_id,cv_roc_auc,cv_accuracy
+Logistic_Regression,1,Champion,60e11540956f49eb8e8b9b9c3f768da2,0.7875224109729537,0.7132499999999999
+Gradient_Boosting,2,Challenger,7352ad2b23b34a60bb10c9ec8cc9b492,0.7706595227733359,0.7020000000000001
+Random_Forest,3,Candidate,d8ea2af06e614a0a88a17cc921de9d34,0.7673641511662798,0.69825
