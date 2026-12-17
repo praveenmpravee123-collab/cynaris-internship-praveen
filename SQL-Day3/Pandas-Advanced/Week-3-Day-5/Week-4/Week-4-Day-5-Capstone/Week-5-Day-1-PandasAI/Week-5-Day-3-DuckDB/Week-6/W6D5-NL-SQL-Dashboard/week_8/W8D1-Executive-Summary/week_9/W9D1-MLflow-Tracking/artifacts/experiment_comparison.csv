@@ -1,0 +1,4 @@
+Experiment,Status,Total Records,Duplicates,Missing Salary,Missing Locality,Average Salary,Median Salary,Missing Salary Percentage
+01_Baseline_Analysis,FINISHED,835.0,5.0,338.0,581.0,63087.59505030182,19250.0,40.47904191616766
+02_Cleaned_Analysis,FINISHED,830.0,0.0,335.0,0.0,22725.86021969697,18500.0,40.36144578313253
+03_Median_Imputation,FINISHED,830.0,0.0,0.0,0.0,21020.241938253013,18500.0,0.0
