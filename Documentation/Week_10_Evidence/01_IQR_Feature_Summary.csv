@@ -1,0 +1,5 @@
+﻿Feature,Q1,Q3,IQR,Lower_Bound,Upper_Bound,Anomaly_Count,Anomaly_Rate_Pct,Zero_IQR
+corrected_lead_time_days,1.0,2.0,1.0,-0.5,3.5,8,7.2727272727272725,False
+calculated_variance_days,0.0,1.0,1.0,-1.5,2.5,0,0.0,False
+defect_rate,0.0,0.0,0.0,0.0,0.0,17,15.454545454545453,True
+shortfall_rate,0.0,0.0,0.0,0.0,0.0,25,22.727272727272727,True

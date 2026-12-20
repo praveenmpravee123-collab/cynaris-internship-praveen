@@ -1,0 +1,6 @@
+﻿Method,Flagged_Orders,Flagged_Rate_Pct
+IQR,27,24.545454545454547
+Z-Score,6,5.454545454545454
+Isolation Forest,11,10.0
+Combined - Any Method,29,26.36363636363636
+Consensus - At Least Two Methods,11,10.0

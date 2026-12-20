@@ -1,0 +1,739 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc 3.14" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>Week 10 - Stakeholder Feedback Incorporation</title>
+  <style>
+    /* Default styles provided by pandoc.
+    ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+    */
+    html {
+      color: #1a1a1a;
+      color: light-dark(#1a1a1a, #fdfdfd);
+      background-color: #fdfdfd;
+      background-color: light-dark(#fdfdfd, #1a1a1a);
+      color-scheme: light dark;
+    }
+    body {
+      margin: 0 auto;
+      max-width: 36em;
+      padding-left: 50px;
+      padding-right: 50px;
+      padding-top: 50px;
+      padding-bottom: 50px;
+      hyphens: auto;
+      overflow-wrap: break-word;
+      text-rendering: optimizeLegibility;
+      font-kerning: normal;
+    }
+    @media (max-width: 600px) {
+      body {
+        font-size: 0.9em;
+        padding: 12px;
+      }
+      h1 {
+        font-size: 1.8em;
+      }
+    }
+    p {
+      margin: 1em 0;
+    }
+    a, a:visited {
+      color: inherit;
+    }
+    img {
+      max-width: 100%;
+    }
+    svg {
+      height: auto;
+      max-width: 100%;
+    }
+    h1, h2, h3, h4, h5, h6 {
+      margin-top: 1.4em;
+    }
+    h5, h6 {
+      font-size: 1em;
+      font-style: italic;
+    }
+    h6 {
+      font-weight: normal;
+    }
+    ol, ul {
+      padding-left: 1.7em;
+      margin-top: 1em;
+    }
+    li > ol, li > ul {
+      margin-top: 0;
+    }
+    blockquote {
+      margin: 1em 0 1em 1.7em;
+      padding-left: 1em;
+      border-left: 2px solid;
+      border-color: #e6e6e6;
+      border-color: light-dark(#e6e6e6, #4c4c4c);
+      color: #606060;
+      color: light-dark(#606060, #b6b6b6);
+    }
+    code {
+      white-space: pre-wrap;
+      font-family: Menlo, Monaco, Consolas, 'Lucida Console', monospace;
+      font-size: 85%;
+      margin: 0;
+      hyphens: manual;
+    }
+    pre {
+      margin: 1em 0;
+      overflow: auto;
+    }
+    pre code {
+      padding: 0;
+      overflow: visible;
+      overflow-wrap: normal;
+    }
+    .sourceCode {
+     background-color: transparent;
+     overflow: visible;
+    }
+    hr {
+      border: none;
+      border-top: 1px solid currentColor;
+      height: 1px;
+      margin: 1em 0;
+    }
+    table {
+      margin: 1em 0;
+      border-collapse: collapse;
+      width: 100%;
+      overflow-x: auto;
+      display: block;
+      font-variant-numeric: lining-nums tabular-nums;
+    }
+    table caption {
+      margin-bottom: 0.75em;
+    }
+    tbody {
+      margin-top: 0.5em;
+      border-top: 1px solid currentColor;
+      border-bottom: 1px solid currentColor;
+    }
+    th {
+      border-top: 1px solid currentColor;
+      padding: 0.25em 0.5em 0.25em 0.5em;
+    }
+    td {
+      padding: 0.125em 0.5em 0.25em 0.5em;
+    }
+    header {
+      margin-bottom: 4em;
+      text-align: center;
+    }
+    #TOC li {
+      list-style: none;
+    }
+    #TOC ul {
+      padding-left: 1.3em;
+    }
+    #TOC > ul {
+      padding-left: 0;
+    }
+    #TOC a:not(:hover) {
+      text-decoration: none;
+    }
+    span.smallcaps{font-variant: small-caps;}
+    em, em em em, em em em em em {
+      font-style: italic;
+    }
+    em em, em em em em {
+      font-style: normal;
+    }
+    div.columns{display: flex; gap: 1.5em;}
+    div.column{flex: auto;}
+    @media screen {
+    div.columns{gap: min(4vw, 1.5em);}
+    div.column{overflow-x: auto;}
+    }
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    /* The extra [class] is a hack that increases specificity enough to
+       override a similar rule in reveal.js */
+    ul.task-list[class]{list-style: none;}
+    ul.task-list li input[type="checkbox"] {
+      font-size: inherit;
+      width: 0.8em;
+      margin: 0 0.8em 0.2em -1.6em;
+      vertical-align: middle;
+    }
+    @media print {
+      html {
+        color-scheme: light only;
+      }
+      html, body, pre, code {
+        background-color: transparent;
+      }
+      body, a, a:visited, blockquote {
+        color: black;
+      }
+      pre, code {
+        padding: 0;
+      }
+      p, h2, h3 {
+        orphans: 3;
+        widows: 3;
+      }
+      h2, h3, h4 {
+        page-break-after: avoid;
+      }
+    }  </style>
+</head>
+<body>
+<header id="title-block-header">
+<h1 class="title">Week 10 - Stakeholder Feedback Incorporation</h1>
+</header>
+<h1 id="meesho-supply-chain-analytics">MEESHO – SUPPLY CHAIN
+ANALYTICS</h1>
+<h2 id="week-10-stakeholder-feedback-incorporation-report">Week 10 –
+Stakeholder Feedback Incorporation Report</h2>
+<p><strong>Prepared by:</strong> Praveen Kumar M<br />
+<strong>Role:</strong> Data Analyst Intern<br />
+<strong>Organization:</strong> Cynaris Solutions Pvt. Ltd.<br />
+<strong>Project:</strong> Supplier Performance Analytics<br />
+<strong>Date:</strong> 20 December 2026</p>
+<hr />
+<h2 id="purpose">1. Purpose</h2>
+<p>This document consolidates available milestone reviewer feedback,
+records the improvements implemented throughout the project, and
+identifies outstanding actions required before final project
+handover.</p>
+<p>The objective is to improve analytical reliability, dashboard
+usability, business relevance, documentation quality, and
+reproducibility.</p>
+<h2 id="feedback-sources">2. Feedback Sources</h2>
+<p>The feedback incorporated in this report is based on:</p>
+<ul>
+<li>Milestone reviewer assessments.</li>
+<li>Milestone revision requests.</li>
+<li>Mentor guidance regarding dashboard submission.</li>
+<li>Internal analytical and dashboard self-review.</li>
+</ul>
+<p>Direct feedback from Meesho business stakeholders and independent
+peer reviewers has not been confirmed. Therefore, milestone reviewer
+feedback is distinguished from formal client acceptance.</p>
+<h2 id="feedback-incorporation-summary">3. Feedback Incorporation
+Summary</h2>
+<table>
+<colgroup>
+<col style="width: 5%" />
+<col style="width: 22%" />
+<col style="width: 59%" />
+<col style="width: 11%" />
+</colgroup>
+<thead>
+<tr>
+<th>Milestone</th>
+<th>Feedback Area</th>
+<th>Improvement Implemented</th>
+<th>Status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Week 1</td>
+<td>Data reliability and lineage</td>
+<td>Added reliability metrics, source documentation, and transformation
+lineage</td>
+<td>Implemented</td>
+</tr>
+<tr>
+<td>Week 3</td>
+<td>Scalability and automated validation</td>
+<td>Conducted synthetic scalability testing and automated data
+validation</td>
+<td>Implemented</td>
+</tr>
+<tr>
+<td>Week 4</td>
+<td>Visualization evidence</td>
+<td>Prepared four chart files and detailed interpretation notes</td>
+<td>Revision prepared</td>
+</tr>
+<tr>
+<td>Week 6</td>
+<td>Advanced analytics and assumptions</td>
+<td>Added anomaly detection, sample-size limitations, and proposed
+predictive modelling methodology</td>
+<td>Partially addressed</td>
+</tr>
+<tr>
+<td>Week 8</td>
+<td>Stakeholder-focused KPI dashboard</td>
+<td>Created a dedicated five-KPI interactive Power BI dashboard</td>
+<td>Resubmitted</td>
+</tr>
+<tr>
+<td>Week 9</td>
+<td>Dashboard publication and review</td>
+<td>Prepared local interactive dashboard, PDF export, and self-review
+documentation</td>
+<td>Partially addressed</td>
+</tr>
+</tbody>
+</table>
+<h2 id="week-1-data-reliability-and-lineage">4. Week 1 – Data
+Reliability and Lineage</h2>
+<h3 id="feedback-area">Feedback Area</h3>
+<p>Strengthen data reliability measurements and document how source data
+is transformed into business KPIs.</p>
+<h3 id="improvements-implemented">Improvements Implemented</h3>
+<ul>
+<li>Assessed completeness and uniqueness across three source
+datasets.</li>
+<li>Validated supplier and route relationships.</li>
+<li>Identified two lead-time inconsistencies and recalculated lead time
+using transaction dates.</li>
+<li>Documented KPI calculation logic and transformation lineage.</li>
+<li>Identified incomplete supplier coverage in the monthly summary
+dataset.</li>
+</ul>
+<h3 id="evidence">Evidence</h3>
+<ul>
+<li>Data inventory and data dictionary.</li>
+<li>Milestone 1 report.</li>
+<li>Data profiling notebook.</li>
+<li>Week 5 cross-source validation evidence.</li>
+</ul>
+<h3 id="outcome">Outcome</h3>
+<p>Improved transparency and reproducibility of the analytical
+pipeline.</p>
+<h2 id="week-3-scalability-and-automated-validation">5. Week 3 –
+Scalability and Automated Validation</h2>
+<h3 id="feedback-area-1">Feedback Area</h3>
+<p>Extend the analytical pipeline beyond the original dataset size and
+strengthen automated validation.</p>
+<h3 id="improvements-implemented-1">Improvements Implemented</h3>
+<p>Synthetic scalability testing was conducted at four dataset
+sizes:</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: right;">Records</th>
+<th style="text-align: right;">Processing Time</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: right;">110</td>
+<td style="text-align: right;">0.0131 seconds</td>
+</tr>
+<tr>
+<td style="text-align: right;">1,100</td>
+<td style="text-align: right;">0.0171 seconds</td>
+</tr>
+<tr>
+<td style="text-align: right;">11,000</td>
+<td style="text-align: right;">0.0581 seconds</td>
+</tr>
+<tr>
+<td style="text-align: right;">110,000</td>
+<td style="text-align: right;">0.5027 seconds</td>
+</tr>
+</tbody>
+</table>
+<p>Additionally:</p>
+<ul>
+<li>Completed 14 automated unit tests.</li>
+<li>Implemented a reusable reporting pipeline.</li>
+<li>Cross-validated analytical results using Python and SQLite.</li>
+<li>Completed 185 out of 185 cross-validation checks.</li>
+</ul>
+<h3 id="evidence-1">Evidence</h3>
+<ul>
+<li>Milestone 3 report.</li>
+<li>Week 7 Insight Validation Report.</li>
+<li>Week 7 automated reporting evidence.</li>
+</ul>
+<h3 id="outcome-1">Outcome</h3>
+<p>Improved confidence in analytical consistency and demonstrated
+processing scalability under synthetic test conditions.</p>
+<p>These timings represent local data-processing tests, not production
+dashboard loading performance.</p>
+<h2 id="week-4-visualization-evidence">6. Week 4 – Visualization
+Evidence</h2>
+<h3 id="feedback-area-2">Feedback Area</h3>
+<p>Provide actual visualizations and detailed interpretation notes to
+support analytical conclusions.</p>
+<h3 id="improvements-implemented-2">Improvements Implemented</h3>
+<p>Prepared four visualizations:</p>
+<ol type="1">
+<li>Monthly OTIF trend.</li>
+<li>Lead-time distribution.</li>
+<li>Supplier OTIF comparison.</li>
+<li>KPI correlation analysis.</li>
+</ol>
+<p>Each visualization was supported by business interpretation and
+analytical limitations.</p>
+<h3 id="evidence-2">Evidence</h3>
+<ul>
+<li>Week_4_Core_Analysis_Report.pdf</li>
+<li>Week_4_Charts folder</li>
+<li>Week_4_Revised_Submission.zip</li>
+</ul>
+<h3 id="outcome-2">Outcome</h3>
+<p>Improved traceability between visual evidence and business
+findings.</p>
+<p>Reviewer acceptance of the revised submission has not been
+confirmed.</p>
+<h2 id="week-6-advanced-analytics-and-methodological-assumptions">7.
+Week 6 – Advanced Analytics and Methodological Assumptions</h2>
+<h3 id="feedback-area-3">Feedback Area</h3>
+<p>Strengthen advanced analytical capabilities through predictive
+modelling or deeper cohort analysis, and clarify assumptions and
+potential biases.</p>
+<h3 id="improvements-implemented-3">Improvements Implemented</h3>
+<ul>
+<li>Supplier performance segmentation.</li>
+<li>Product category performance analysis.</li>
+<li>Monthly performance trend analysis.</li>
+<li>Statistical hypothesis testing.</li>
+<li>Sample-size limitations.</li>
+<li>Cross-source reconciliation assessment.</li>
+<li>Proposed predictive model deployment methodology.</li>
+<li>Week 10 anomaly detection module.</li>
+</ul>
+<p>The anomaly detection module applies three complementary methods:</p>
+<table>
+<thead>
+<tr>
+<th>Method</th>
+<th style="text-align: right;">Flagged Orders</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>IQR</td>
+<td style="text-align: right;">27</td>
+</tr>
+<tr>
+<td>Z-Score</td>
+<td style="text-align: right;">6</td>
+</tr>
+<tr>
+<td>Isolation Forest</td>
+<td style="text-align: right;">11</td>
+</tr>
+<tr>
+<td>Combined unique flagged orders</td>
+<td style="text-align: right;">29</td>
+</tr>
+<tr>
+<td>Consensus investigation orders</td>
+<td style="text-align: right;">11</td>
+</tr>
+</tbody>
+</table>
+<h3 id="evidence-3">Evidence</h3>
+<ul>
+<li>Milestone 3 report.</li>
+<li>Week 5 Core Analysis Report.</li>
+<li>Week 8 Model Deployment Brief.</li>
+<li>Week 10 anomaly detection evidence.</li>
+</ul>
+<h3 id="outcome-3">Outcome</h3>
+<p>Extended the project from descriptive analysis to statistical testing
+and unsupervised anomaly detection.</p>
+<p>Supervised predictive modelling and deeper cohort analysis remain
+potential future improvements. A production predictive model has not
+been trained or deployed.</p>
+<h2 id="week-8-stakeholder-focused-kpi-dashboard">8. Week 8 –
+Stakeholder-Focused KPI Dashboard</h2>
+<h3 id="feedback-area-4">Feedback Area</h3>
+<p>Provide a clear draft dashboard containing three to five specific
+KPIs tailored to Meesho Supply Chain stakeholders.</p>
+<h3 id="improvements-implemented-4">Improvements Implemented</h3>
+<p>Created a dedicated interactive Power BI dashboard containing exactly
+five primary KPIs.</p>
+<table>
+<thead>
+<tr>
+<th>KPI</th>
+<th style="text-align: right;">Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Total Orders</td>
+<td style="text-align: right;">110</td>
+</tr>
+<tr>
+<td>OTIF Rate</td>
+<td style="text-align: right;">70.00%</td>
+</tr>
+<tr>
+<td>Average Defect Rate</td>
+<td style="text-align: right;">0.56%</td>
+</tr>
+<tr>
+<td>Average Lead Time</td>
+<td style="text-align: right;">1.89 days</td>
+</tr>
+<tr>
+<td>Average Signed Delivery Variance</td>
+<td style="text-align: right;">0.34 days</td>
+</tr>
+</tbody>
+</table>
+<p>The dashboard also includes:</p>
+<ul>
+<li>Supplier-wise OTIF comparison.</li>
+<li>Monthly performance trends.</li>
+<li>Product category comparisons.</li>
+<li>Supplier tier distribution.</li>
+<li>Delivery status distribution.</li>
+<li>Interactive supplier and category filters.</li>
+<li>Conditional OTIF alerts against the 85% target.</li>
+<li>Detailed supplier performance scorecard.</li>
+</ul>
+<p>Supplier and category filter tests were completed successfully.</p>
+<h3 id="evidence-4">Evidence</h3>
+<ul>
+<li>Week_8_Draft_Dashboard.pbix</li>
+<li>Week_8_Draft_Dashboard.pdf</li>
+<li>Week_8_Revised_Submission.zip</li>
+</ul>
+<h3 id="outcome-4">Outcome</h3>
+<p>The revised dashboard directly addresses the requested KPI scope and
+improves stakeholder-focused performance monitoring.</p>
+<p>The revised dashboard supersedes the earlier six-KPI dashboard
+described in the Week 8 presentation. Reviewer approval remains pending
+confirmation.</p>
+<h2 id="week-9-dashboard-publication-and-review">9. Week 9 – Dashboard
+Publication and Review</h2>
+<h3 id="submission-constraint">Submission Constraint</h3>
+<p>Power BI Service publication could not be completed because an
+organizational work account was unavailable.</p>
+<h3 id="mentor-guidance">Mentor Guidance</h3>
+<p>The mentor advised proceeding with submission without a work
+account.</p>
+<h3 id="improvements-implemented-5">Improvements Implemented</h3>
+<ul>
+<li>Developed a two-page interactive Power BI dashboard.</li>
+<li>Implemented supplier, category, and month-level drill-down.</li>
+<li>Added conditional OTIF alerts.</li>
+<li>Completed manual OTIF verification for three purchase orders.</li>
+<li>Conducted dashboard performance testing.</li>
+<li>Exported the dashboard to PDF.</li>
+<li>Documented internal self-review and revisions.</li>
+</ul>
+<h3 id="performance-evidence">Performance Evidence</h3>
+<p>All 20 measured visual refresh operations completed within 5 seconds,
+with a maximum recorded visual refresh duration of 497 milliseconds.</p>
+<p>These measurements represent individual visual refresh durations
+rather than total application startup or full dashboard loading
+time.</p>
+<h3 id="outstanding-actions">Outstanding Actions</h3>
+<ul>
+<li>Online dashboard publication.</li>
+<li>Independent peer review.</li>
+<li>Formal stakeholder acceptance.</li>
+</ul>
+<h2 id="week-10-additional-analytical-improvements">10. Week 10 –
+Additional Analytical Improvements</h2>
+<p>The anomaly detection module was developed to support proactive
+investigation of unusual historical supplier performance.</p>
+<h3 id="results">Results</h3>
+<table>
+<thead>
+<tr>
+<th>Metric</th>
+<th style="text-align: right;">Result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Purchase orders analysed</td>
+<td style="text-align: right;">110</td>
+</tr>
+<tr>
+<td>Suppliers analysed</td>
+<td style="text-align: right;">10</td>
+</tr>
+<tr>
+<td>Combined flagged orders</td>
+<td style="text-align: right;">29</td>
+</tr>
+<tr>
+<td>High-priority investigation orders</td>
+<td style="text-align: right;">4</td>
+</tr>
+<tr>
+<td>Medium-priority investigation orders</td>
+<td style="text-align: right;">7</td>
+</tr>
+<tr>
+<td>Low-priority investigation orders</td>
+<td style="text-align: right;">18</td>
+</tr>
+<tr>
+<td>Flagged orders with operational issues</td>
+<td style="text-align: right;">27</td>
+</tr>
+<tr>
+<td>Flagged orders without operational issues</td>
+<td style="text-align: right;">2</td>
+</tr>
+</tbody>
+</table>
+<p>Supplier S003 contributed six of the eleven high- and medium-priority
+investigation orders.</p>
+<h3 id="validation-evidence">Validation Evidence</h3>
+<table>
+<thead>
+<tr>
+<th>Validation Category</th>
+<th>Result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Analytical integrity checks</td>
+<td>21/21 PASS</td>
+</tr>
+<tr>
+<td>CSV export checks</td>
+<td>10/10 PASS</td>
+</tr>
+<tr>
+<td>Chart export checks</td>
+<td>4/4 PASS</td>
+</tr>
+</tbody>
+</table>
+<p>A total of ten CSV reports and four visualization files were
+generated.</p>
+<p>These checks establish data and output integrity, not anomaly
+detection accuracy.</p>
+<h2 id="business-recommendations">11. Business Recommendations</h2>
+<h3
+id="recommendation-1-prioritize-supplier-investigations">Recommendation
+1 – Prioritize Supplier Investigations</h3>
+<p>Investigate the eleven consensus-flagged purchase orders, beginning
+with the four high-priority cases.</p>
+<p>Give particular attention to supplier S003 and the Home &amp; Kitchen
+category.</p>
+<h3
+id="recommendation-2-strengthen-supplier-performance-monitoring">Recommendation
+2 – Strengthen Supplier Performance Monitoring</h3>
+<p>Use the Power BI dashboard to monitor OTIF, defects, lead time, and
+delivery variance.</p>
+<p>Review suppliers below the 85% OTIF target and establish corrective
+action plans.</p>
+<h3 id="recommendation-3-improve-data-governance">Recommendation 3 –
+Improve Data Governance</h3>
+<p>Resolve differences between transactional purchase order records and
+monthly supplier summaries before combining them for enterprise
+reporting.</p>
+<p>Confirm supplier coverage, reporting definitions, aggregation grain,
+and source ownership.</p>
+<h2 id="outstanding-improvements-and-action-plan">12. Outstanding
+Improvements and Action Plan</h2>
+<table>
+<colgroup>
+<col style="width: 53%" />
+<col style="width: 8%" />
+<col style="width: 25%" />
+<col style="width: 12%" />
+</colgroup>
+<thead>
+<tr>
+<th>Action</th>
+<th>Priority</th>
+<th>Proposed Owner</th>
+<th>Status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Investigate high-priority anomaly records</td>
+<td>High</td>
+<td>Supply Chain Operations</td>
+<td>Recommended</td>
+</tr>
+<tr>
+<td>Review underperforming suppliers</td>
+<td>High</td>
+<td>Supplier Management</td>
+<td>Recommended</td>
+</tr>
+<tr>
+<td>Reconcile cross-source reporting differences</td>
+<td>High</td>
+<td>Data Governance Team</td>
+<td>Pending</td>
+</tr>
+<tr>
+<td>Conduct independent dashboard review</td>
+<td>Medium</td>
+<td>Project Reviewer</td>
+<td>Pending</td>
+</tr>
+<tr>
+<td>Publish dashboard to an authorized workspace</td>
+<td>Medium</td>
+<td>BI Administrator</td>
+<td>Pending</td>
+</tr>
+<tr>
+<td>Develop and validate supervised predictive models</td>
+<td>Medium</td>
+<td>Data Science Team</td>
+<td>Proposed</td>
+</tr>
+<tr>
+<td>Schedule automated reporting pipeline</td>
+<td>Medium</td>
+<td>Data Engineering Team</td>
+<td>Proposed</td>
+</tr>
+<tr>
+<td>Obtain formal stakeholder acceptance</td>
+<td>High</td>
+<td>Project Stakeholders</td>
+<td>Pending</td>
+</tr>
+</tbody>
+</table>
+<p>The proposed owners represent suggested business responsibilities and
+have not been formally assigned.</p>
+<h2 id="limitations">13. Limitations</h2>
+<ul>
+<li>The transactional dataset contains only 110 purchase orders.</li>
+<li>Five suppliers have fewer than ten purchase orders each.</li>
+<li>The monthly summary dataset covers only five of the ten
+transactional suppliers.</li>
+<li>Cross-source reporting differences remain unresolved.</li>
+<li>IQR is sensitive to zero-IQR features.</li>
+<li>Z-Score is sensitive to skewed distributions.</li>
+<li>Isolation Forest contamination was set to an exploratory assumption
+of 10%.</li>
+<li>Investigation priorities are based on analyst-defined method
+agreement.</li>
+<li>No ground-truth anomaly labels are available.</li>
+<li>Independent peer review and direct stakeholder acceptance have not
+been confirmed.</li>
+<li>Production deployment and scheduled automation remain proposed
+activities.</li>
+</ul>
+<h2 id="conclusion">14. Conclusion</h2>
+<p>Available milestone reviewer feedback has been incorporated through
+improvements in data validation, scalability testing, analytical
+documentation, visualization evidence, KPI dashboard design, and anomaly
+detection.</p>
+<p>The project now provides a stronger analytical foundation for
+supplier performance monitoring and evidence-based operational
+investigation.</p>
+<p>Outstanding actions have been documented transparently to support
+future stakeholder review, production readiness, and final project
+handover.</p>
+<hr />
+</body>
+</html>

@@ -1,0 +1,11 @@
+﻿supplier_id,Total_Orders,IQR_Anomalies,ZScore_Anomalies,Isolation_Anomalies,Combined_Anomalies,Consensus_Anomalies,Combined_Rate_Pct,Sample_Size
+S003,19,8,4,5,8,6,42.10526315789473,10+ Orders
+S005,19,8,1,2,8,2,42.10526315789473,10+ Orders
+S002,19,6,1,1,6,2,31.57894736842105,10+ Orders
+S008,3,2,0,1,2,1,66.66666666666666,Limited Sample
+S001,19,1,0,1,2,0,10.526315789473683,10+ Orders
+S004,19,1,0,0,1,0,5.263157894736842,10+ Orders
+S007,3,1,0,0,1,0,33.33333333333333,Limited Sample
+S010,3,0,0,1,1,0,33.33333333333333,Limited Sample
+S006,3,0,0,0,0,0,0.0,Limited Sample
+S009,3,0,0,0,0,0,0.0,Limited Sample

@@ -1,0 +1,22 @@
+﻿Stage,Validation_Check,Status
+Dataset Preparation,Expected records,PASS
+Dataset Preparation,Unique purchase orders,PASS
+Dataset Preparation,No missing feature values,PASS
+Dataset Preparation,No duplicate records,PASS
+Dataset Preparation,Valid lead time,PASS
+Dataset Preparation,Valid ordered quantities,PASS
+Dataset Preparation,Baseline OTIF consistency,PASS
+Isolation Forest,All records scored,PASS
+Isolation Forest,Valid binary anomaly flags,PASS
+Isolation Forest,No missing anomaly scores,PASS
+Isolation Forest,Finite anomaly scores,PASS
+Isolation Forest,Original order count preserved,PASS
+Combined Anomaly Detection,All 110 orders retained,PASS
+Combined Anomaly Detection,Unique purchase orders retained,PASS
+Combined Anomaly Detection,Valid method counts,PASS
+Combined Anomaly Detection,No missing priority labels,PASS
+Combined Anomaly Detection,Priority totals reconcile,PASS
+Combined Anomaly Detection,Supplier totals reconcile,PASS
+Combined Anomaly Detection,Consensus totals reconcile,PASS
+Combined Anomaly Detection,Combined anomaly totals reconcile,PASS
+Combined Anomaly Detection,Baseline OTIF preserved,PASS

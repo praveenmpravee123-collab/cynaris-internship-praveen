@@ -1,0 +1,12 @@
+﻿po_number,supplier_id,product_category,corrected_lead_time_days,calculated_variance_days,defect_rate,shortfall_rate,calculated_otif,anomaly_method_count,investigation_priority,isolation_anomaly_score,anomaly_business_status
+PO-2025-0033,S003,Home & Kitchen,6,2,0.0,0.0,0,3,High,0.7186688012445565,Flagged with Operational Issue
+PO-2025-0035,S005,Personal Care,3,2,0.0,11.11111111111111,0,3,High,0.7097481130122898,Flagged with Operational Issue
+PO-2025-0023,S003,Home & Kitchen,4,1,6.3,6.25,0,3,High,0.68776445536267,Flagged with Operational Issue
+PO-2026-0003,S003,Home & Kitchen,5,2,5.3,5.263157894736842,0,3,High,0.6721348812333489,Flagged with Operational Issue
+PO-2025-0008,S008,Home & Kitchen,1,0,3.3,3.3333333333333335,0,2,Medium,0.6972591267538306,Flagged with Operational Issue
+PO-2025-0053,S003,Home & Kitchen,5,2,4.5,4.545454545454546,0,2,Medium,0.6474854739319618,Flagged with Operational Issue
+PO-2025-0032,S002,Apparel,3,2,4.3,4.3478260869565215,0,2,Medium,0.6310842885622897,Flagged with Operational Issue
+PO-2025-0005,S005,Personal Care,3,2,0.0,6.666666666666667,0,2,Medium,0.5979931194395326,Flagged with Operational Issue
+PO-2026-0018,S003,Home & Kitchen,4,1,2.3,2.3255813953488373,0,2,Medium,0.5944314732985828,Flagged with Operational Issue
+PO-2026-0002,S002,Apparel,2,1,5.1,5.128205128205128,0,2,Medium,0.5939306028423063,Flagged with Operational Issue
+PO-2025-0063,S003,Home & Kitchen,4,1,5.2,5.172413793103448,0,2,Medium,0.5906398252562224,Flagged with Operational Issue
