@@ -1,0 +1,13 @@
+Risk,Priority,Recommendation
+Synthetic data only,HIGH,Validate real data sources and data contracts
+No live production deployment,HIGH,Containerize and deploy to a staging environment
+Limited authentication,HIGH,"Implement OAuth2, RBAC and managed secrets"
+HTTPS not validated,HIGH,Configure TLS and network isolation
+AI and ML serving not exposed through API,HIGH,Implement authenticated inference endpoints
+Database scalability not validated,MEDIUM,Evaluate PostgreSQL and connection pooling
+Variable local AI response time,MEDIUM,Benchmark cold and warm inference separately
+Limited concurrent request testing,MEDIUM,Perform external load and stress testing
+No centralized monitoring,MEDIUM,"Implement Prometheus, Grafana and alerting"
+Backup and recovery not tested,HIGH,Automate backups and validate recovery
+Synthetic ML evaluation,HIGH,Validate business models on unseen real data
+Unsigned static dashboard export,MEDIUM,Apply access control when publishing real data
