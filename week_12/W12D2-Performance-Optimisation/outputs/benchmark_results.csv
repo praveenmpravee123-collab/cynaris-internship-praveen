@@ -1,0 +1,4 @@
+Query,DuckDB_ms,Pandas_ms,Speedup_x,Winner,Result_Validation,Time_Reduction_pct
+Region Wise Performance,5.078,8.264,1.63,DuckDB,PASS,38.55
+Category Wise Performance,6.061,8.466,1.4,DuckDB,PASS,28.41
+Monthly Revenue Trend,7.736,37.107,4.8,DuckDB,PASS,79.15

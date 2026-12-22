@@ -1,0 +1,20 @@
+W9D4 - Testing and Validation
+=============================================
+Dataset shape: PASS
+No missing values: PASS
+No duplicate records: PASS
+Train-test split: PASS
+Three models trained: PASS
+All metrics available: PASS
+Correct best model selection: PASS
+MLflow database exists: PASS
+MLflow runs completed: PASS
+MLflow metrics logged: PASS
+Comparison CSV exists: PASS
+Four charts available: PASS
+Three evidence screenshots available: PASS
+=============================================
+Total Tests: 13
+Passed: 13
+Failed: 0
+Success Rate: 100.00%
