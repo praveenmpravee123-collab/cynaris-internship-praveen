@@ -1,0 +1,6 @@
+Test,Status
+Parameter Isolation,PASS
+Parameterized Cache HIT,PASS
+Cached DataFrame Protection,PASS
+Manual Cache Invalidation,PASS
+Invalid Query Handling,PASS

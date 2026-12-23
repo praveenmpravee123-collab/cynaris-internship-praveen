@@ -1,0 +1,110 @@
+[
+    {
+        "event_id": "0163c96c-7a1a-4596-bb7f-d309365468cb",
+        "timestamp": "2026-12-23T04:40:52.634778+00:00",
+        "actor": "anonymous",
+        "action": "GET",
+        "resource": "/health",
+        "status_code": 200,
+        "outcome": "SUCCESS"
+    },
+    {
+        "event_id": "35ff8e67-f96b-46b6-a8cd-c29e6bc33d83",
+        "timestamp": "2026-12-23T04:40:52.662197+00:00",
+        "actor": "admin",
+        "action": "GET",
+        "resource": "/data",
+        "status_code": 200,
+        "outcome": "SUCCESS"
+    },
+    {
+        "event_id": "266e66f0-cb9a-45ff-b750-3c6ca7b5eb1e",
+        "timestamp": "2026-12-23T04:40:52.677584+00:00",
+        "actor": "analyst",
+        "action": "GET",
+        "resource": "/data",
+        "status_code": 200,
+        "outcome": "SUCCESS"
+    },
+    {
+        "event_id": "1792938a-d566-4a49-8fc4-3704a0bdc556",
+        "timestamp": "2026-12-23T04:40:52.693045+00:00",
+        "actor": "viewer",
+        "action": "GET",
+        "resource": "/data",
+        "status_code": 200,
+        "outcome": "SUCCESS"
+    },
+    {
+        "event_id": "990a49b5-ad03-4117-8131-47ecf7b013e2",
+        "timestamp": "2026-12-23T04:40:52.704426+00:00",
+        "actor": "anonymous",
+        "action": "GET",
+        "resource": "/data",
+        "status_code": 401,
+        "outcome": "DENIED"
+    },
+    {
+        "event_id": "dea890f1-28cd-4b03-b893-41bcf4903308",
+        "timestamp": "2026-12-23T04:40:52.714035+00:00",
+        "actor": "anonymous",
+        "action": "GET",
+        "resource": "/data",
+        "status_code": 401,
+        "outcome": "DENIED"
+    },
+    {
+        "event_id": "bc3464d5-c443-4323-8c2c-94e0ae27aa79",
+        "timestamp": "2026-12-23T04:40:52.729251+00:00",
+        "actor": "analyst",
+        "action": "GET",
+        "resource": "/admin",
+        "status_code": 403,
+        "outcome": "DENIED"
+    },
+    {
+        "event_id": "e120caea-68ef-41cf-b5a8-ae392c791d92",
+        "timestamp": "2026-12-23T04:40:52.750517+00:00",
+        "actor": "viewer",
+        "action": "GET",
+        "resource": "/analytics",
+        "status_code": 403,
+        "outcome": "DENIED"
+    },
+    {
+        "event_id": "410bb85f-5036-480f-aca3-7064f2a9dbe5",
+        "timestamp": "2026-12-23T04:40:52.763730+00:00",
+        "actor": "admin",
+        "action": "POST",
+        "resource": "/employees",
+        "status_code": 200,
+        "outcome": "SUCCESS"
+    },
+    {
+        "event_id": "6bfd2f13-a068-4325-9ca7-e694a894fc7c",
+        "timestamp": "2026-12-23T04:40:52.778143+00:00",
+        "actor": "viewer",
+        "action": "POST",
+        "resource": "/employees",
+        "status_code": 403,
+        "outcome": "DENIED"
+    },
+    {
+        "event_id": "d60a7a58-755e-409a-baa3-f06495879192",
+        "timestamp": "2026-12-23T04:40:52.794387+00:00",
+        "actor": "admin",
+        "action": "POST",
+        "resource": "/employees",
+        "status_code": 422,
+        "outcome": "REJECTED"
+    },
+    {
+        "event_id": "b32319bb-037a-4eb1-9925-0d32cfe4a3af",
+        "timestamp": "2026-12-23T04:40:52.803506+00:00",
+        "actor": "admin",
+        "action": "GET",
+        "resource": "/unknown",
+        "status_code": 404,
+        "outcome": "REJECTED"
+    }
+]

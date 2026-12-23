@@ -1,0 +1,8 @@
+Permission,Admin,Analyst,Viewer
+analyse_data,True,True,False
+delete_data,True,False,False
+export_data,True,True,False
+manage_users,True,False,False
+read_data,True,True,True
+view_audit_logs,True,False,False
+write_data,True,False,False

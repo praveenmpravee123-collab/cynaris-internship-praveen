@@ -1,0 +1,2 @@
+Total_Requests,Cache_Hits,Cache_Misses,Cached_Queries,Hit_Rate_pct,Average_Speedup_x,Maximum_Speedup_x
+55,50,5,5,90.91,127.88,190.18

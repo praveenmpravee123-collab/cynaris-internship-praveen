@@ -1,0 +1,22 @@
+Test,Expected,Actual,Passed,Status
+Public health endpoint,200,200,True,PASS
+Missing API key rejected,401,401,True,PASS
+Invalid API key rejected,401,401,True,PASS
+Admin data access,200,200,True,PASS
+Analyst data access,200,200,True,PASS
+Viewer data access,200,200,True,PASS
+Admin endpoint access,200,200,True,PASS
+Analyst admin access blocked,403,403,True,PASS
+Viewer admin access blocked,403,403,True,PASS
+Admin analytics access,200,200,True,PASS
+Analyst analytics access,200,200,True,PASS
+Viewer analytics access blocked,403,403,True,PASS
+Admin valid write request,200,200,True,PASS
+Analyst write access blocked,403,403,True,PASS
+Viewer write access blocked,403,403,True,PASS
+Invalid input rejected,422,422,True,PASS
+API documentation disabled,404,404,True,PASS
+OpenAPI schema disabled,404,404,True,PASS
+Raw sensitive values not exposed,True,True,True,PASS
+Confidential salary protected,True,True,True,PASS
+API keys not exposed in response,True,True,True,PASS

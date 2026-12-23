@@ -1,0 +1,6 @@
+age,tenure_months,monthly_charges,support_calls,usage_hours,contract_type,payment_method,predicted_churn,churn_probability,churn_probability_pct,predicted_status,risk_level
+25,3,2500.0,9,20.0,Monthly,UPI,1,0.9661,96.61,Likely to Churn,High
+45,60,800.0,1,180.0,Two Year,Credit Card,0,0.0281,2.81,Likely to Retain,Low
+35,12,1800.0,5,90.0,One Year,Debit Card,1,0.6405,64.05,Likely to Churn,Medium
+55,48,1200.0,2,150.0,Two Year,Net Banking,0,0.0753,7.53,Likely to Retain,Low
+29,6,2800.0,10,15.0,Monthly,UPI,1,0.9744,97.44,Likely to Churn,High
