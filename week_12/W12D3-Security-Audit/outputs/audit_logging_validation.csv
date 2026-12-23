@@ -1,0 +1,15 @@
+Test,Passed,Status
+All API requests logged,True,PASS
+Required audit fields present,True,PASS
+Unique audit event IDs,True,PASS
+UTC timestamps recorded,True,PASS
+Successful access recorded,True,PASS
+Denied access recorded,True,PASS
+Rejected requests recorded,True,PASS
+Unauthorized requests identified,True,PASS
+Forbidden requests identified,True,PASS
+API keys excluded from logs,True,PASS
+Passwords excluded from logs,True,PASS
+Sensitive values excluded from logs,True,PASS
+Audit logs use valid JSON format,True,PASS
+All structured events persisted to stream,True,PASS

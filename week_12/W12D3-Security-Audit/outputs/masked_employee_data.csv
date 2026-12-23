@@ -1,0 +1,6 @@
+employee_id,name,email,phone,aadhaar,pan,salary
+101,Ravi,r***@example.com,******1234,********1234,******000X,CONFIDENTIAL
+102,Priya,p***@example.com,******2345,********2345,******001X,CONFIDENTIAL
+103,Arun,a***@example.com,******3456,********3456,******002X,CONFIDENTIAL
+104,Sneha,s***@example.com,******4567,********4567,******003X,CONFIDENTIAL
+105,Kumar,k***@example.com,******5678,********5678,******004X,CONFIDENTIAL

@@ -1,0 +1,108 @@
+Security Module,Test,Status
+Environment Validation,pandas,PASS
+Environment Validation,numpy,PASS
+Environment Validation,matplotlib,PASS
+Environment Validation,seaborn,PASS
+Environment Validation,duckdb,PASS
+Environment Validation,sqlalchemy,PASS
+Environment Validation,fastapi,PASS
+Environment Validation,pydantic,PASS
+Environment Validation,httpx,PASS
+Environment Validation,hashlib,PASS
+Environment Validation,hmac,PASS
+Environment Validation,secrets,PASS
+Environment Validation,sqlite3,PASS
+Environment Validation,logging,PASS
+Environment Validation,re,PASS
+Environment Validation,json,PASS
+Authentication & Password Hashing,Valid admin login,PASS
+Authentication & Password Hashing,Valid analyst login,PASS
+Authentication & Password Hashing,Valid viewer login,PASS
+Authentication & Password Hashing,Invalid password rejected,PASS
+Authentication & Password Hashing,Unknown user rejected,PASS
+Authentication & Password Hashing,Empty password rejected,PASS
+Authentication & Password Hashing,Unique random salts,PASS
+Authentication & Password Hashing,Same password produces different hashes,PASS
+Authentication & Password Hashing,No plaintext password in user records,PASS
+Authentication & Password Hashing,Secure hash length validation,PASS
+Role-Based Access Control,Admin read access,PASS
+Role-Based Access Control,Admin write access,PASS
+Role-Based Access Control,Admin delete access,PASS
+Role-Based Access Control,Admin user management,PASS
+Role-Based Access Control,Admin audit log access,PASS
+Role-Based Access Control,Analyst read access,PASS
+Role-Based Access Control,Analyst analysis access,PASS
+Role-Based Access Control,Analyst export access,PASS
+Role-Based Access Control,Analyst write blocked,PASS
+Role-Based Access Control,Analyst delete blocked,PASS
+Role-Based Access Control,Analyst user management blocked,PASS
+Role-Based Access Control,Viewer read access,PASS
+Role-Based Access Control,Viewer analysis blocked,PASS
+Role-Based Access Control,Viewer export blocked,PASS
+Role-Based Access Control,Viewer delete blocked,PASS
+Role-Based Access Control,Unknown user blocked,PASS
+Role-Based Access Control,Invalid permission blocked,PASS
+Role-Based Access Control,Invalid credentials blocked,PASS
+SQL Injection Prevention,Valid admin lookup,PASS
+SQL Injection Prevention,Valid analyst lookup,PASS
+SQL Injection Prevention,Valid viewer lookup,PASS
+SQL Injection Prevention,Unknown username,PASS
+SQL Injection Prevention,Empty username,PASS
+SQL Injection Prevention,Legitimate apostrophe,PASS
+SQL Injection Prevention,Unexpected quotation mark,PASS
+SQL Injection Prevention,Unexpected SQL keyword,PASS
+SQL Injection Prevention,Unexpected special characters,PASS
+SQL Injection Prevention,Oversized input,PASS
+SQL Injection Prevention,Parameterized department lookup,PASS
+SQL Injection Prevention,Database record count preserved,PASS
+SQL Injection Prevention,Original records unchanged,PASS
+Sensitive Data Masking,Email addresses masked,PASS
+Sensitive Data Masking,Phone numbers masked,PASS
+Sensitive Data Masking,Aadhaar numbers masked,PASS
+Sensitive Data Masking,PAN numbers masked,PASS
+Sensitive Data Masking,Salary values hidden,PASS
+Sensitive Data Masking,Phone last four digits preserved,PASS
+Sensitive Data Masking,Aadhaar last four digits preserved,PASS
+Sensitive Data Masking,Employee IDs preserved,PASS
+Sensitive Data Masking,Original dataset unchanged,PASS
+Sensitive Data Masking,Record count preserved,PASS
+Sensitive Data Masking,Invalid email safely redacted,PASS
+Sensitive Data Masking,Invalid phone safely redacted,PASS
+Sensitive Data Masking,Invalid Aadhaar safely redacted,PASS
+Sensitive Data Masking,Invalid PAN safely redacted,PASS
+Sensitive Data Masking,Missing sensitive values safely handled,PASS
+API Security Validation,Public health endpoint,PASS
+API Security Validation,Missing API key rejected,PASS
+API Security Validation,Invalid API key rejected,PASS
+API Security Validation,Admin data access,PASS
+API Security Validation,Analyst data access,PASS
+API Security Validation,Viewer data access,PASS
+API Security Validation,Admin endpoint access,PASS
+API Security Validation,Analyst admin access blocked,PASS
+API Security Validation,Viewer admin access blocked,PASS
+API Security Validation,Admin analytics access,PASS
+API Security Validation,Analyst analytics access,PASS
+API Security Validation,Viewer analytics access blocked,PASS
+API Security Validation,Admin valid write request,PASS
+API Security Validation,Analyst write access blocked,PASS
+API Security Validation,Viewer write access blocked,PASS
+API Security Validation,Invalid input rejected,PASS
+API Security Validation,API documentation disabled,PASS
+API Security Validation,OpenAPI schema disabled,PASS
+API Security Validation,Raw sensitive values not exposed,PASS
+API Security Validation,Confidential salary protected,PASS
+API Security Validation,API keys not exposed in response,PASS
+Audit Logging,All API requests logged,PASS
+Audit Logging,Required audit fields present,PASS
+Audit Logging,Unique audit event IDs,PASS
+Audit Logging,UTC timestamps recorded,PASS
+Audit Logging,Successful access recorded,PASS
+Audit Logging,Denied access recorded,PASS
+Audit Logging,Rejected requests recorded,PASS
+Audit Logging,Unauthorized requests identified,PASS
+Audit Logging,Forbidden requests identified,PASS
+Audit Logging,API keys excluded from logs,PASS
+Audit Logging,Passwords excluded from logs,PASS
+Audit Logging,Sensitive values excluded from logs,PASS
+Audit Logging,Audit logs use valid JSON format,PASS
+Audit Logging,All structured events persisted to stream,PASS
