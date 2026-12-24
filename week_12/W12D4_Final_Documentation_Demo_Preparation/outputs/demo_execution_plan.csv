@@ -1,0 +1,9 @@
+Step,Section,Duration_Min,Demonstration,Evidence
+1,Project Introduction,1,"Explain project objectives, business use cases and technology stack.",Executive KPI Summary
+2,Platform Architecture,1,"Explain data ingestion, processing, storage, AI, ML, API and reporting layers.",production_architecture.png
+3,Data Analytics and Dashboard,1,"Present data quality results, analytical outputs and business dashboard.",production_dashboard.html
+4,AI and Machine Learning,1,"Explain ML evaluation metrics, local AI response time and experiment tracking.",platform_performance_summary.csv
+5,Performance Optimisation,2,Compare DuckDB and Pandas execution times and explain query caching benefits.,benchmark_results.csv
+6,Security Audit,2,"Explain authentication, RBAC, SQL injection prevention, masking and audit logging.",security_scorecard.csv
+7,Executive Scorecard,1,Present consolidated validation results and key performance improvements.,Consolidated Executive Scorecard
+8,Limitations and Future Scope,1,"Explain production risks, deployment limitations and future improvements.",security_risk_register.csv

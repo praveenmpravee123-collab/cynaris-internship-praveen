@@ -1,0 +1,18 @@
+Metric,Value
+Benchmark Queries,3
+DuckDB Query Wins,3
+Average DuckDB Speedup (x),2.61
+Maximum DuckDB Speedup (x),4.8
+Average Query Time Reduction (%),48.7
+Total Cache Requests,55
+Cache Hits,50
+Cache Misses,5
+Cache Hit Rate (%),90.91
+Average Cache Speedup (x),127.88
+Maximum Cache Speedup (x),190.18
+Average Cache Time Reduction (%),99.14
+Validation Checks,13
+Passed Checks,13
+Failed Checks,0
+Validation Pass Rate (%),100.0
+Overall Status,PASS

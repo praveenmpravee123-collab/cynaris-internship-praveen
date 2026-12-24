@@ -1,0 +1,27 @@
+Category,Metric,Value,Unit
+Architecture,Raw Records,5010.0,Records
+Architecture,Processed Records,4985.0,Records
+Architecture,Removed Records,25.0,Records
+Machine Learning,MAE,89.05,INR
+Machine Learning,RMSE,150.54,INR
+Machine Learning,R2 Score,0.999958,Score
+Artificial Intelligence,Local AI Response Time,6.21,Seconds
+API,Endpoints Tested,7.0,Endpoints
+API,Concurrent Requests,20.0,Requests
+API,Request Success Rate,100.0,%
+API,Average Request Latency,237.36,ms
+API,P95 Request Latency,593.44,ms
+API,Request Throughput,20.89,Requests/sec
+Performance,Average DuckDB Speedup,2.61,x
+Performance,Maximum DuckDB Speedup,4.8,x
+Performance,Average Query Time Reduction,48.7,%
+Caching,Cache Hit Rate,90.91,%
+Caching,Average Cache Speedup,127.88,x
+Caching,Maximum Cache Speedup,190.18,x
+Caching,Average Cache Time Reduction,99.14,%
+Security,Security Checks Passed,107.0,Checks
+Security,Security Pass Rate,100.0,%
+Evidence,Available Evidence Files,48.0,Files
+Evidence,Reports Successfully Loaded,11.0,Reports
+Validation,Total Checks Passed,172.0,Checks
+Validation,Overall Pass Rate,100.0,%
