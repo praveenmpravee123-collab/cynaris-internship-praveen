@@ -1,0 +1,8 @@
+Control,Implementation,Purpose
+Password Security,PBKDF2-HMAC-SHA256,Secure password hashing
+Authentication,Credential Validation,Verify user identity
+Authorisation,Role-Based Access Control,Restrict operations by user role
+Database Security,Parameterised SQL,Prevent SQL injection
+Data Privacy,Sensitive Data Masking,Reduce sensitive data exposure
+API Security,Authentication and Input Validation,Protect analytical API endpoints
+Audit Logging,Structured Security Events,Track security-related activities

@@ -1,0 +1,8 @@
+File,Size (KB),Status
+production_architecture_review.ipynb,58.26,AVAILABLE
+production_analytics.duckdb,524.0,AVAILABLE
+mlflow_tracking.db,1008.0,AVAILABLE
+production_dashboard.html,4720.7,AVAILABLE
+production_monitoring.log,3.56,AVAILABLE
+production_architecture.png,601.64,AVAILABLE
+production_architecture.svg,133.97,AVAILABLE

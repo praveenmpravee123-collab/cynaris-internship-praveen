@@ -1,0 +1,46 @@
+W9D5 - Tracked DA Experiment Pipeline
+End-to-End Pipeline Test Results
+=================================================================
+Test Date: 2026-12-04 11:00:37
+
+01. Dataset file exists: PASS
+02. Dataset contains 5000 records: PASS
+03. No missing values: PASS
+04. No duplicate records: PASS
+05. Unique customer IDs: PASS
+06. Valid binary target: PASS
+07. Seven input features: PASS
+08. Training dataset contains 4000 records: PASS
+09. Testing dataset contains 1000 records: PASS
+10. No train-test overlap: PASS
+11. Customer ID and target excluded from features: PASS
+12. MLflow database exists: PASS
+13. MLflow experiment is active: PASS
+14. Three models trained: PASS
+15. Three successful MLflow runs: PASS
+16. Cross-validation metrics logged: PASS
+17. Best model selected using CV ROC-AUC: PASS
+18. Final test metrics logged: PASS
+19. Confusion matrix contains 1000 records: PASS
+20. Test prediction count is correct: PASS
+21. Valid prediction probabilities: PASS
+22. Three model versions registered: PASS
+23. Champion alias is valid: PASS
+24. Challenger alias is valid: PASS
+25. Candidate alias is valid: PASS
+26. Registered model prediction reproducibility: PASS
+27. Registered model probability reproducibility: PASS
+28. Reloaded model accuracy consistency: PASS
+29. Sample customer predictions generated: PASS
+30. All eight chart files exist: PASS
+31. All six report files exist: PASS
+32. MLflow dataset artifact exists: PASS
+33. MLflow EDA chart artifacts exist: PASS
+34. MLflow evaluation chart artifacts exist: PASS
+
+=================================================================
+Total Tests: 34
+Passed: 34
+Failed: 0
+Success Rate: 100.00%
+Overall Status: PASS

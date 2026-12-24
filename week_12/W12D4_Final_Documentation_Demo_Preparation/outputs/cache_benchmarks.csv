@@ -1,0 +1,6 @@
+Query,Cache_Miss_ms,Cache_Hit_ms,Speedup_x,Time_Reduction_pct,Result_Validation
+Q1 - Overall Business KPIs,4.5388,0.0589,77.07,98.7,PASS
+Q2 - Region Wise Performance,6.2248,0.0608,102.41,99.02,PASS
+Q3 - Category Wise Performance,6.1108,0.0435,140.39,99.29,PASS
+Q4 - Monthly Revenue Trend,6.784,0.0357,190.18,99.47,PASS
+Q5 - Top 10 High Value Orders,4.8185,0.0372,129.37,99.23,PASS

@@ -1,0 +1,6 @@
+Query,Execution_Time_sec,Returned_Rows,Status
+Q1 - Overall Business KPIs,0.005529,1,PASS
+Q2 - Region Wise Performance,0.015003,5,PASS
+Q3 - Category Wise Performance,0.007817,5,PASS
+Q4 - Monthly Revenue Trend,0.009112,12,PASS
+Q5 - Top 10 High Value Orders,0.007325,10,PASS

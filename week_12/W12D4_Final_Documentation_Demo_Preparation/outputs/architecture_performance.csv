@@ -1,0 +1,15 @@
+Metric,Value,Unit
+Raw Records,5010.0,Records
+Processed Records,4985.0,Records
+Removed Records,25.0,Records
+Total Revenue,138756009.0,INR
+ML Mean Absolute Error,89.0497,INR
+ML Root Mean Squared Error,150.5366,INR
+ML R2 Score,0.999958,Score
+Local AI Response Time,6.21,Seconds
+API Endpoints Tested,7.0,Endpoints
+Concurrent Requests,20.0,Requests
+Request Success Rate,100.0,Percent
+Average Request Latency,237.36,Milliseconds
+P95 Request Latency,593.44,Milliseconds
+Request Throughput,20.89,Requests/sec

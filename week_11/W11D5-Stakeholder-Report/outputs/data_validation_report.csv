@@ -1,0 +1,9 @@
+Validation Check,Status
+No Missing Values,PASS
+No Duplicate Rows,PASS
+Unique Order IDs,PASS
+Valid Quantity,PASS
+Valid Revenue,PASS
+Valid Cost,PASS
+Valid Discount,PASS
+Profit Calculation,PASS

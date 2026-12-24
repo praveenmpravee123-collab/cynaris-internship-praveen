@@ -1,0 +1,10 @@
+Section,Talking Point
+Project Introduction,"The Full AI Data Platform is a locally validated prototype integrating data analytics, machine learning, local AI, APIs and reporting."
+Architecture,"The architecture processed 4,985 records and passed 52 recorded architecture validation checks."
+Machine Learning,The synthetic-data ML evaluation achieved an R2 score of 0.999958. Real-world generalisation remains unvalidated.
+API Performance,The local API tests recorded a 100.00% request success rate and an average latency of 237.36 ms.
+Performance Optimisation,DuckDB achieved an average speedup of 2.61x across the three recorded benchmark queries.
+Query Caching,Query caching achieved a 90.91% hit rate and an average speedup of 127.88x under controlled local benchmark conditions.
+Security,"All 107 recorded security checks passed, with individual test evidence reconciled against the security scorecard."
+Executive Results,"The consolidated scorecard contains 172 recorded validation checks, with 100.00% passing."
+Production Limitations,"The platform has not been deployed to a live production environment. HTTPS, scalability, real-data validation and disaster recovery require further work."

@@ -1,0 +1,11 @@
+Test,Passed,Status
+Valid admin login,True,PASS
+Valid analyst login,True,PASS
+Valid viewer login,True,PASS
+Invalid password rejected,True,PASS
+Unknown user rejected,True,PASS
+Empty password rejected,True,PASS
+Unique random salts,True,PASS
+Same password produces different hashes,True,PASS
+No plaintext password in user records,True,PASS
+Secure hash length validation,True,PASS
