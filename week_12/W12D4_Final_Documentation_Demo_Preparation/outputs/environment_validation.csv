@@ -1,0 +1,12 @@
+Package,Version,Status
+pandas,3.1.2,PASS
+numpy,2.5.5,PASS
+matplotlib,3.11.2,PASS
+seaborn,0.13.2,PASS
+sklearn,1.9.1,PASS
+duckdb,2.0.1,PASS
+sqlalchemy,2.1.10,PASS
+fastapi,0.168.3,PASS
+pydantic,2.14.4,PASS
+httpx,0.29.0,PASS
+mlflow,3.18.2,PASS

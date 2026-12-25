@@ -1,0 +1,16 @@
+Test,Passed,Status
+Email addresses masked,True,PASS
+Phone numbers masked,True,PASS
+Aadhaar numbers masked,True,PASS
+PAN numbers masked,True,PASS
+Salary values hidden,True,PASS
+Phone last four digits preserved,True,PASS
+Aadhaar last four digits preserved,True,PASS
+Employee IDs preserved,True,PASS
+Original dataset unchanged,True,PASS
+Record count preserved,True,PASS
+Invalid email safely redacted,True,PASS
+Invalid phone safely redacted,True,PASS
+Invalid Aadhaar safely redacted,True,PASS
+Invalid PAN safely redacted,True,PASS
+Missing sensitive values safely handled,True,PASS

@@ -1,0 +1,12 @@
+﻿Metric,Value
+Provider,Ollama
+Model,qwen2.5:3b
+Deployment,Local
+Business Questions,7
+Questions Passed,7
+Average Inference Seconds,2.0186396587142617
+Total Tests,21
+Passed Tests,21
+Failed Tests,0
+Pass Rate (%),100.0
+Overall Status,PASS

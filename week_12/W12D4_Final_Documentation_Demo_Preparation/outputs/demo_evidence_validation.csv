@@ -1,0 +1,13 @@
+Day,Evidence,Relative_Path,Status
+W12D1,production_architecture.png,week_12/W12D1-Production-Architecture-Review/production_architecture.png,PASS
+W12D1,production_dashboard.html,week_12/W12D1-Production-Architecture-Review/production_dashboard.html,PASS
+W12D1,platform_performance_summary.csv,week_12/W12D1-Production-Architecture-Review/platform_performance_summary.csv,PASS
+W12D1,production_readiness_assessment.csv,week_12/W12D1-Production-Architecture-Review/production_readiness_assessment.csv,PASS
+W12D2,benchmark_results.csv,week_12/W12D2-Performance-Optimisation/outputs/benchmark_results.csv,PASS
+W12D2,cache_benchmark_results.csv,week_12/W12D2-Performance-Optimisation/outputs/cache_benchmark_results.csv,PASS
+W12D2,cache_statistics.csv,week_12/W12D2-Performance-Optimisation/outputs/cache_statistics.csv,PASS
+W12D2,cache_performance_comparison.png,week_12/W12D2-Performance-Optimisation/outputs/cache_performance_comparison.png,PASS
+W12D3,security_scorecard.csv,week_12/W12D3-Security-Audit/outputs/security_scorecard.csv,PASS
+W12D3,consolidated_security_tests.csv,week_12/W12D3-Security-Audit/outputs/consolidated_security_tests.csv,PASS
+W12D3,security_risk_register.csv,week_12/W12D3-Security-Audit/outputs/security_risk_register.csv,PASS
+W12D3,W12D3_Security_Audit_Report.pdf,week_12/W12D3-Security-Audit/outputs/W12D3_Security_Audit_Report.pdf,PASS

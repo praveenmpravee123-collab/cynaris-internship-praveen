@@ -1,0 +1,14 @@
+Test,Expected,Actual,Passed,Status
+Valid admin lookup,1,1,True,PASS
+Valid analyst lookup,1,1,True,PASS
+Valid viewer lookup,1,1,True,PASS
+Unknown username,0,0,True,PASS
+Empty username,0,0,True,PASS
+Legitimate apostrophe,1,1,True,PASS
+Unexpected quotation mark,0,0,True,PASS
+Unexpected SQL keyword,0,0,True,PASS
+Unexpected special characters,0,0,True,PASS
+Oversized input,0,0,True,PASS
+Parameterized department lookup,1,1,True,PASS
+Database record count preserved,5,5,True,PASS
+Original records unchanged,True,True,True,PASS

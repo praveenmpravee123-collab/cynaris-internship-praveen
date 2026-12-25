@@ -1,0 +1,9 @@
+Risk ID,Risk,Likelihood,Impact,Recommendation,Status,Risk Score,Severity
+R001,Unencrypted network communication,4,5,Enforce HTTPS and TLS,Not Implemented,20,CRITICAL
+R002,Brute-force authentication attempts,4,4,Rate limiting and account protection,Not Implemented,16,HIGH
+R003,API key leakage or misuse,3,5,Secret manager and key rotation,Not Implemented,15,HIGH
+R004,Audit log loss or tampering,3,5,Persistent tamper-resistant logging,Not Implemented,15,HIGH
+R005,Sensitive data exposure at rest,3,5,Encryption at rest and access controls,Not Implemented,15,HIGH
+R006,Vulnerable software dependencies,3,4,Automated dependency vulnerability scanning,Not Assessed,12,HIGH
+R008,Hardcoded demonstration credentials,3,4,Remove demo credentials before deployment,Demo Only,12,HIGH
+R007,Insufficient user-level audit attribution,3,3,Unique user identity in audit events,Not Implemented,9,MEDIUM

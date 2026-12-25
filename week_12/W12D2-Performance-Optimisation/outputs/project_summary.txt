@@ -1,0 +1,53 @@
+
+=================================================================
+W12D2 - PERFORMANCE OPTIMISATION
+FINAL PROJECT SUMMARY
+=================================================================
+
+Date                     : 22-12-2026
+Dataset                  : Synthetic Sales Dataset
+Total Records            : 100,000
+Total Columns            : 10
+DuckDB Version           : 2.0.1
+Database Type            : In-Memory
+
+BUSINESS METRICS
+-----------------------------------------------------------------
+Total Revenue            : INR 23,695,710,161.54
+Total Profit             : INR 6,526,348,892.77
+
+QUERY PERFORMANCE
+-----------------------------------------------------------------
+CSV Loading Time         : 0.160841 seconds
+Analytical Queries       : 5
+Benchmark Queries        : 3
+Benchmark Repetitions    : 10
+DuckDB Wins              : 3/3
+Average DuckDB Speedup   : 2.61x
+Average Time Reduction   : 48.70%
+
+QUERY CACHING PERFORMANCE
+-----------------------------------------------------------------
+Total Cache Requests     : 55
+Cache Hits               : 50.0
+Cache Misses             : 5.0
+Cache Hit Rate           : 90.91%
+Average Cache Speedup    : 127.88x
+Maximum Cache Speedup    : 190.18x
+Cache Reliability Tests  : 5/5 PASS
+
+LIMITATIONS
+-----------------------------------------------------------------
+- Benchmark results are specific to this environment and dataset.
+- Data loading time is excluded from the engine comparison.
+- Cache hit rate reflects the repeated-query test workload.
+- Cache invalidation is manual.
+- Production caching requires TTL and memory limits.
+
+FINAL VALIDATION
+-----------------------------------------------------------------
+Validation Checks Passed : 13/13
+Output Files Generated   : 12
+Project Status           : PASS
+
+=================================================================

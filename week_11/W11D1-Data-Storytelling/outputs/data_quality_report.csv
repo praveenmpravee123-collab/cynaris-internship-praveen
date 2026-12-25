@@ -1,0 +1,11 @@
+Quality_Check,Issues_Found,Status
+Missing Values,0,PASS
+Duplicate Rows,0,PASS
+Duplicate Order IDs,0,PASS
+Invalid Quantity,0,PASS
+Invalid Unit Price,0,PASS
+Invalid Discount,0,PASS
+Negative Revenue,0,PASS
+Negative Cost,0,PASS
+Revenue Calculation Errors,0,PASS
+Profit Calculation Errors,0,PASS

@@ -1,0 +1,7 @@
+﻿Security_Control,Total_Tests,Passed,Failed,Pass_Rate_pct,Status
+Audit Logging,6,6,0,100.0,PASS
+Authentication,7,7,0,100.0,PASS
+Data Masking,6,6,0,100.0,PASS
+Database Integrity,4,4,0,100.0,PASS
+RBAC,14,14,0,100.0,PASS
+SQL Security,6,6,0,100.0,PASS

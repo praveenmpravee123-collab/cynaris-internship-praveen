@@ -1,0 +1,15 @@
+﻿Role,Action,Expected,Actual,Status
+admin,view_dashboard,True,True,PASS
+admin,run_analytics,True,True,PASS
+admin,view_audit_logs,True,True,PASS
+admin,manage_users,True,True,PASS
+analyst,view_dashboard,True,True,PASS
+analyst,run_analytics,True,True,PASS
+analyst,view_audit_logs,False,False,PASS
+analyst,manage_users,False,False,PASS
+viewer,view_dashboard,True,True,PASS
+viewer,run_analytics,False,False,PASS
+viewer,view_audit_logs,False,False,PASS
+viewer,manage_users,False,False,PASS
+unknown,view_dashboard,False,False,PASS
+admin,drop_database,False,False,PASS

@@ -1,0 +1,19 @@
+Test,Expected,Actual,Passed,Status
+Admin read access,True,True,True,PASS
+Admin write access,True,True,True,PASS
+Admin delete access,True,True,True,PASS
+Admin user management,True,True,True,PASS
+Admin audit log access,True,True,True,PASS
+Analyst read access,True,True,True,PASS
+Analyst analysis access,True,True,True,PASS
+Analyst export access,True,True,True,PASS
+Analyst write blocked,False,False,True,PASS
+Analyst delete blocked,False,False,True,PASS
+Analyst user management blocked,False,False,True,PASS
+Viewer read access,True,True,True,PASS
+Viewer analysis blocked,False,False,True,PASS
+Viewer export blocked,False,False,True,PASS
+Viewer delete blocked,False,False,True,PASS
+Unknown user blocked,False,False,True,PASS
+Invalid permission blocked,False,False,True,PASS
+Invalid credentials blocked,False,False,True,PASS

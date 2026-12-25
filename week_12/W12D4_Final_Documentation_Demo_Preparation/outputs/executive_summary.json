@@ -1,0 +1,67 @@
+{
+    "project": "Full AI Data Platform",
+    "lesson": "W12D4 - Final Documentation and Demo Preparation",
+    "generated_at": "2026-12-24T04:42:07.339507",
+    "environment": {
+        "operating_system": "Linux",
+        "python_version": "3.14.4",
+        "dependencies_validated": 11,
+        "dependencies_passed": 11
+    },
+    "evidence": {
+        "available_files": 48,
+        "source_reports_loaded": 11
+    },
+    "validation": {
+        "total_recorded_checks": 172,
+        "passed_checks": 172,
+        "failed_checks": 0,
+        "pass_rate_pct": 100.0,
+        "status": "PASS"
+    },
+    "architecture": {
+        "layers_documented": 11,
+        "validation_checks": 52,
+        "processed_records": 4985,
+        "identified_risks": 12,
+        "deployment_blockers": 4
+    },
+    "performance": {
+        "average_duckdb_speedup": 2.61,
+        "maximum_duckdb_speedup": 4.8,
+        "average_query_time_reduction_pct": 48.7,
+        "cache_hit_rate_pct": 90.91,
+        "average_cache_speedup": 127.88,
+        "maximum_cache_speedup": 190.18,
+        "average_cache_time_reduction_pct": 99.14
+    },
+    "security": {
+        "modules": 7,
+        "total_checks": 107,
+        "passed_checks": 107,
+        "failed_checks": 0,
+        "evidence_reconciliation": "PASS",
+        "identified_risks": 8,
+        "critical_risks": 1,
+        "high_risks": 6,
+        "medium_risks": 1
+    },
+    "demo": {
+        "sections": 8,
+        "duration_minutes": 10,
+        "talking_points": 9,
+        "evidence_available": 12,
+        "evidence_required": 12,
+        "preparation_status": "PREPARED",
+        "manual_rehearsal": "PENDING",
+        "live_delivery": "PENDING"
+    },
+    "limitations": [
+        "Validation results are consolidated historical records.",
+        "Recorded checks may overlap across project modules.",
+        "Synthetic data was used for local evaluation.",
+        "Live production deployment has not been completed.",
+        "Production security and scalability require further validation."
+    ],
+    "production_deployment_status": "REVIEW REQUIRED"
+}

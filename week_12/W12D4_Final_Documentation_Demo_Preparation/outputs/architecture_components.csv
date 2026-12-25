@@ -1,0 +1,12 @@
+Layer,Technology,Purpose
+Data Sources,"CSV, Synthetic Datasets",Source data ingestion
+Data Processing,"Python, Pandas, NumPy","Cleaning, transformation and validation"
+Database and Storage,"DuckDB, SQLAlchemy",Analytical queries and persistent storage
+Performance Optimisation,"DuckDB SQL, Query Caching",Reduce analytical query execution time
+Machine Learning,"Scikit-learn, MLflow",Predictive analytics and experiment tracking
+Artificial Intelligence,Local LLM,AI-assisted analytical responses
+API Services,"FastAPI, Pydantic",Validated analytical API endpoints
+Security,"Authentication, RBAC, PBKDF2",Identity verification and access control
+Data Protection,"Data Masking, Parameterised SQL",Sensitive data and database protection
+Business Intelligence,"HTML Dashboards, Visualisation",Business KPI reporting
+Monitoring and Auditing,"Structured Logs, Audit Trails",Activity tracking and system monitoring

@@ -1,0 +1,29 @@
+﻿Metric,Value
+Project,AI Data Analyst Platform
+Programme,3-Month Programme
+Milestone,W12D5 - Full Capstone Demo
+Dataset Type,Synthetic Sales
+Dataset Records,100000
+Historical Checks,172
+Historical Passed,172
+Fresh Live Tests,206
+Fresh Live Passed,206
+Fresh Live Failed,0
+Live Pass Rate (%),100.0
+Live Modules,7
+Total Revenue (INR),2491657489.23
+Total Cost (INR),1673875785.53
+Total Profit (INR),817781703.7
+Profit Margin (%),32.82079126985949
+Best ML Model,Random Forest
+Best ML RMSE,2573.9715976661
+Best ML R2,0.8849033559595665
+Local LLM,qwen2.5:3b
+AI Questions Passed,7
+AI Average Inference (sec),2.0186396587142617
+Security Tests Passed,43
+API Endpoints,7
+API Requests,23
+API Average Response (ms),22.536608695652173
+Deployment,Local Demonstration
+Final Status,PASS
