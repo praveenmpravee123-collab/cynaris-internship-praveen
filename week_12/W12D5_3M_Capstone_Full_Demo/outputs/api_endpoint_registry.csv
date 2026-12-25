@@ -1,0 +1,8 @@
+﻿Method,Endpoint,Name
+GET,/health,api_health
+GET,/kpis,get_api_kpis
+GET,/analytics/regions,get_api_regions
+GET,/analytics/categories,get_api_categories
+GET,/analytics/monthly,get_api_monthly
+POST,/analytics/query,execute_api_analytics
+POST,/analytics/region,get_single_region

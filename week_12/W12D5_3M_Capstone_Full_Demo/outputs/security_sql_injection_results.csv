@@ -1,0 +1,5 @@
+﻿Test_Input,Matched_Rows,Status
+' OR '1'='1,0,PASS
+'; DROP TABLE sales; --,0,PASS
+' UNION SELECT NULL --,0,PASS
+South' OR 1=1 --,0,PASS

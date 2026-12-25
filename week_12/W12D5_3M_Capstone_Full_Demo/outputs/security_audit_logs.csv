@@ -1,0 +1,5 @@
+﻿Timestamp_UTC,Role,Action,Decision
+2026-12-25T05:37:54.190808+00:00,admin,view_audit_logs,ALLOWED
+2026-12-25T05:37:54.190858+00:00,analyst,run_analytics,ALLOWED
+2026-12-25T05:37:54.190931+00:00,viewer,manage_users,DENIED
+2026-12-25T05:37:54.190981+00:00,unknown,view_dashboard,DENIED

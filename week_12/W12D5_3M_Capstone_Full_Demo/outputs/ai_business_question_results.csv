@@ -1,0 +1,8 @@
+﻿Question,Expected_Intent,AI_Intent,Inference_Seconds,SQL_ms,Insight,Status
+What is our total sales revenue?,total_revenue,total_revenue,7.170871173000023,32.06888399995478,"Total sales revenue is INR 2,491,657,489.23.",PASS
+Which region generated the highest revenue?,top_region,top_region,5.6718910810000125,29.88283199988473,"South is the highest revenue region with INR 502,169,664.29.",PASS
+Which product category generated the highest profit?,top_category,top_category,0.2612893119999171,24.87933699990208,"Electronics is the most profitable category with INR 164,727,830.23 profit.",PASS
+Which month recorded the highest revenue?,best_month,best_month,0.262824849000026,14.418062000004284,"2025-01 recorded the highest monthly revenue of INR 215,768,874.43.",PASS
+What is the overall profit margin percentage?,profit_margin,profit_margin,0.256048336999811,7.5489790001483925,Overall profit margin is 32.82%.,PASS
+Which sales channel generated the highest revenue?,top_channel,top_channel,0.2534366200000022,18.000899000071513,"Retail is the leading sales channel with INR 836,737,302.32 revenue.",PASS
+How many total orders are in the dataset?,total_orders,total_orders,0.2541162390000409,3.032163999932891,"The dataset contains 100,000 orders.",PASS

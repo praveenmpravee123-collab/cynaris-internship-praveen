@@ -1,0 +1,8 @@
+﻿Intent,Expected,Actual,Status
+total_revenue,2491657489.23,2491657489.23,PASS
+total_profit,817781703.7,817781703.7,PASS
+total_orders,100000,100000,PASS
+profit_margin,32.82,32.82,PASS
+top_region,South,South,PASS
+top_category,Electronics,Electronics,PASS
+best_month,2025-01,2025-01,PASS
