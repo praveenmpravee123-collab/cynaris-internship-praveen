@@ -1,0 +1,9 @@
+Validation_Check,Status
+Criteria CSV available,PASS
+Five acceptance criteria present,PASS
+Unique criterion IDs,PASS
+Required columns available,PASS
+AC05 record available,PASS
+AC05 status valid,PASS
+AC05 recorded as MET,PASS
+No missing status values,PASS

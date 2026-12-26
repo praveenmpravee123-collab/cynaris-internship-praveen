@@ -1,0 +1,4 @@
+Trial,Report_Opening_Seconds,Target_Seconds,Target_Met,Excess_Time_Seconds,Status,Measurement_Method
+1,6.79,5.0,False,1.79,ABOVE TARGET,Manual stopwatch - report selection to visible completion of all visuals
+2,9.22,5.0,False,4.22,ABOVE TARGET,Manual stopwatch - report selection to visible completion of all visuals
+3,7.74,5.0,False,2.74,ABOVE TARGET,Manual stopwatch - report selection to visible completion of all visuals

@@ -1,0 +1,2 @@
+Criterion_ID,Reviewer_Feedback,Verification_Method,Status_Column_Exists,AC05_Record_Exists,Recorded_Status,Validation_Result,Finding,Corrective_Action,Original_File_Modified
+AC05,Status column for AC05 is missing in the client acceptance CSV,Direct inspection of original Week 11 acceptance criteria CSV,True,True,MET,PASS,Reviewer-reported missing status could not be reproduced,Retain original CSV and provide explicit verification evidence,NO

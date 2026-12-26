@@ -1,0 +1,10 @@
+Metric,Value,Unit
+Total Report Opening Trials,3.0,Trials
+Average Report Opening Time,7.917,Seconds
+Minimum Report Opening Time,6.79,Seconds
+Maximum Report Opening Time,9.22,Seconds
+Median Report Opening Time,7.74,Seconds
+Performance Target,5.0,Seconds
+Report Opening Trials Meeting Target,0.0,Trials
+Overview Warm Refresh,0.562,Seconds
+Detailed Analysis Warm Refresh,0.23,Seconds

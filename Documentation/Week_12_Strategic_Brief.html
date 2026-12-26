@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc 3.14" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>Meesho Supply Chain - Final Strategic Brief</title>
+  <style>
+    /* Default styles provided by pandoc.
+    ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+    */
+    span.smallcaps{font-variant: small-caps;}
+    em, em em em, em em em em em {
+      font-style: italic;
+    }
+    em em, em em em em {
+      font-style: normal;
+    }
+    div.columns{display: flex; gap: 1.5em;}
+    div.column{flex: auto;}
+    @media screen {
+    div.columns{gap: min(4vw, 1.5em);}
+    div.column{overflow-x: auto;}
+    }
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    /* The extra [class] is a hack that increases specificity enough to
+       override a similar rule in reveal.js */
+    ul.task-list[class]{list-style: none;}
+    ul.task-list li input[type="checkbox"] {
+      font-size: inherit;
+      width: 0.8em;
+      margin: 0 0.8em 0.2em -1.6em;
+      vertical-align: middle;
+    }
+    @media print {
+      html {
+        color-scheme: light only;
+      }
+      html, body, pre, code {
+        background-color: transparent;
+      }
+      body, a, a:visited, blockquote {
+        color: black;
+      }
+      pre, code {
+        padding: 0;
+      }
+      p, h2, h3 {
+        orphans: 3;
+        widows: 3;
+      }
+      h2, h3, h4 {
+        page-break-after: avoid;
+      }
+    }  </style>
+  <link rel="stylesheet" href="strategic_brief_style.css" />
+</head>
+<body>
+<header id="title-block-header">
+<h1 class="title">Meesho Supply Chain - Final Strategic Brief</h1>
+</header>
+<h1 id="meesho-supply-chain-analytics">MEESHO | SUPPLY CHAIN
+ANALYTICS</h1>
+<h2 id="final-strategic-brief">Final Strategic Brief</h2>
+<p><strong>Prepared by:</strong> Praveen Kumar M.<br />
+<strong>Role:</strong> Data Analyst Intern<br />
+<strong>Organisation:</strong> Cynaris Solutions Pvt. Ltd.<br />
+<strong>Reporting Period:</strong> April 2025 – September 2026<br />
+<strong>Date:</strong> 26 December 2026</p>
+<h2 id="situation">1. Situation</h2>
+<p>The project evaluates supplier reliability, delivery performance and
+product quality across 110 purchase orders, 10 suppliers and five
+product categories over an 18-month reporting period.</p>
+<p>The primary business objective is to improve On-Time In-Full (OTIF)
+delivery performance towards the 85% target while reducing delivery
+delays, quantity shortfalls and quality defects.</p>
+<p>An integrated analytics workflow was developed using Python, data
+validation, statistical analysis, anomaly detection and an interactive
+Power BI dashboard.</p>
+<h2 id="key-findings">2. Key Findings</h2>
+<table>
+<thead>
+<tr>
+<th>Performance Indicator</th>
+<th style="text-align: right;">Result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Total Purchase Orders</td>
+<td style="text-align: right;">110</td>
+</tr>
+<tr>
+<td>Overall OTIF</td>
+<td style="text-align: right;">70.00%</td>
+</tr>
+<tr>
+<td>OTIF Target</td>
+<td style="text-align: right;">85.00%</td>
+</tr>
+<tr>
+<td>OTIF Performance Gap</td>
+<td style="text-align: right;">15 percentage points</td>
+</tr>
+<tr>
+<td>Successful / Failed OTIF Orders</td>
+<td style="text-align: right;">77 / 33</td>
+</tr>
+<tr>
+<td>Average Defect Rate</td>
+<td style="text-align: right;">0.56%</td>
+</tr>
+<tr>
+<td>Average Lead Time</td>
+<td style="text-align: right;">1.89 days</td>
+</tr>
+<tr>
+<td>Average Delivery Variance</td>
+<td style="text-align: right;">+0.34 days</td>
+</tr>
+<tr>
+<td>Suppliers Below OTIF Target</td>
+<td style="text-align: right;">6 of 10</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><strong>Supplier concentration:</strong> Five Tier C suppliers
+account for 29 of the 33 failed OTIF orders (87.88%). S002, S003 and
+S005 represent priority suppliers with larger observed order
+volumes.</li>
+<li><strong>Category performance:</strong> Home &amp; Kitchen records
+the lowest OTIF at 50.00%, followed by Apparel and Personal Care at
+59.09% each.</li>
+<li><strong>Delivery reliability:</strong> 32 orders were delayed,
+representing 29.09% of all purchase orders.</li>
+<li><strong>Anomaly detection:</strong> Eleven orders were flagged by at
+least two analytical methods, including four high-priority investigation
+cases.</li>
+</ul>
+<h2 id="business-implications">3. Business Implications</h2>
+<p>The 15-percentage-point OTIF gap indicates opportunities to improve
+supplier reliability and inventory availability. Repeated delays and
+incomplete deliveries may increase operational disruption, replenishment
+uncertainty and customer dissatisfaction.</p>
+<p>Targeted intervention among underperforming suppliers offers a more
+focused improvement opportunity than applying identical corrective
+actions across all suppliers.</p>
+<p>Five suppliers have only three observed orders each. Their
+performance classifications should therefore be interpreted cautiously.
+Differences between order-level and monthly-summary data also require
+reconciliation before broader business conclusions are drawn.</p>
+<div style="page-break-before: always;">
+
+</div>
+<h2 id="prioritised-strategic-recommendations">4. Prioritised Strategic
+Recommendations</h2>
+<h3 id="priority-1-supplier-performance-recovery">Priority 1 — Supplier
+Performance Recovery</h3>
+<p><strong>Proposed Owner:</strong> Procurement and Supplier
+Management<br />
+<strong>Timeline:</strong> Within 30 days</p>
+<p>Initiate corrective action plans for S002, S003 and S005. Review
+delivery commitments, fulfilment shortfalls and recurring operational
+issues through weekly supplier performance meetings.</p>
+<p><strong>Expected Impact:</strong> Improved OTIF reliability and
+reduced failed deliveries. At the observed volume of 110 orders,
+achieving at least 85% OTIF would require 94 successful orders,
+representing 17 additional successes compared with the current
+baseline.</p>
+<p><strong>Success Measure:</strong> Overall OTIF of at least 85%,
+supported by improved supplier-level performance.</p>
+<h3 id="priority-2-quality-and-anomaly-investigation">Priority 2 —
+Quality and Anomaly Investigation</h3>
+<p><strong>Proposed Owner:</strong> Quality Assurance and
+Logistics<br />
+<strong>Timeline:</strong> Within 7–30 days</p>
+<p>Investigate the 11 consensus anomaly cases, beginning with the four
+high-priority orders. Prioritise Home &amp; Kitchen quality checks,
+dispatch verification and root-cause analysis of delayed or incomplete
+deliveries.</p>
+<p><strong>Expected Impact:</strong> Earlier identification of recurring
+quality and delivery problems, reduced defects and fewer preventable
+fulfilment failures.</p>
+<p><strong>Success Measure:</strong> Review all 11 flagged cases and
+track reductions against the baseline defect rate of 0.56% and
+delayed-order rate of 29.09%.</p>
+<h3 id="priority-3-continuous-monitoring-and-data-governance">Priority 3
+— Continuous Monitoring and Data Governance</h3>
+<p><strong>Proposed Owner:</strong> Business Intelligence and Data
+Operations<br />
+<strong>Timeline:</strong> Within 30–60 days</p>
+<p>Establish recurring supplier scorecard reviews, maintain the 85% OTIF
+alert threshold and reconcile differences between purchase-order and
+monthly-summary datasets. Investigate dashboard initialization overhead
+and establish an authorised online publishing process.</p>
+<p><strong>Expected Impact:</strong> Improved reporting consistency,
+earlier detection of supplier deterioration and more reliable
+stakeholder access to performance insights.</p>
+<p><strong>Success Measure:</strong> Documented data reconciliation,
+recurring KPI reviews and report-opening performance below five
+seconds.</p>
+<h2 id="final-delivery-and-acceptance-status">5. Final Delivery and
+Acceptance Status</h2>
+<p>The final Power BI dashboard includes supplier and category filters,
+three-level drill-down, OTIF threshold alerts, monthly trends and A/B/C
+supplier tiering.</p>
+<p>Four of five client acceptance criteria are fully met. Warm refresh
+times are 0.562 and 0.230 seconds, while three manual report-opening
+trials average 7.92 seconds. The loading criterion therefore remains
+partly met.</p>
+<p>The final PBIX and two-page dashboard PDF are prepared locally.
+Online publishing, independent peer review and formal client acceptance
+remain pending.</p>
+<h2 id="strategic-conclusion">6. Strategic Conclusion</h2>
+<p>Prioritising supplier recovery, targeted quality investigations and
+continuous performance monitoring provides a practical roadmap towards
+improved supply chain reliability.</p>
+<p>The expected impacts and timelines are proposed management targets,
+not guaranteed outcomes or measured post-implementation
+improvements.</p>
+<hr />
+<p><strong>Prepared by Praveen Kumar M. | Data Analyst
+Intern</strong><br />
+<strong>Meesho Supply Chain — Supplier Performance
+Analytics</strong></p>
+</body>
+</html>

@@ -1,0 +1,11 @@
+Validation_Check,Status
+Five acceptance criteria present,PASS
+Eight required columns retained,PASS
+Unique criterion IDs,PASS
+All expected criterion IDs present,PASS
+No missing status values,PASS
+All status values valid,PASS
+AC02 correctly classified,PASS
+AC05 correctly classified,PASS
+Acceptance counts reconciled,PASS
+Original Week 11 CSV preserved,PASS

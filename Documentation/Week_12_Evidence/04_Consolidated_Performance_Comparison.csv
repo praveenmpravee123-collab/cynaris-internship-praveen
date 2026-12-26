@@ -1,0 +1,4 @@
+Test,Duration_Seconds,Measurement_Method,Status
+Overview warm refresh,0.562,Performance Analyzer JSON,PASS
+Detailed Analysis warm refresh,0.23,Performance Analyzer JSON,PASS
+Average report opening,7.917,Manual stopwatch,ABOVE TARGET
