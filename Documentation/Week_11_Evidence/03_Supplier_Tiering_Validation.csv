@@ -1,0 +1,11 @@
+supplier_id,Total_Orders,Successful_OTIF,OTIF_Rate,Calculated_Tier,OTIF_Percentage,Sample_Status,Expected_Tier,Status
+S001,19,16,0.8421052631578947,B,84.21,Standard Sample,B,PASS
+S002,19,12,0.631578947368421,C,63.16,Standard Sample,C,PASS
+S003,19,11,0.5789473684210527,C,57.89,Standard Sample,C,PASS
+S004,19,18,0.9473684210526315,A,94.74,Standard Sample,A,PASS
+S005,19,10,0.5263157894736842,C,52.63,Standard Sample,C,PASS
+S006,3,3,1.0,A,100.0,Limited Sample,A,PASS
+S007,3,1,0.3333333333333333,C,33.33,Limited Sample,C,PASS
+S008,3,0,0.0,C,0.0,Limited Sample,C,PASS
+S009,3,3,1.0,A,100.0,Limited Sample,A,PASS
+S010,3,3,1.0,A,100.0,Limited Sample,A,PASS

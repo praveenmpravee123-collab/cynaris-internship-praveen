@@ -1,0 +1,1397 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc 3.14" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>Week 11 - Integration and Acceptance Criteria Report</title>
+  <style>
+    /* Default styles provided by pandoc.
+    ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+    */
+    html {
+      color: #1a1a1a;
+      color: light-dark(#1a1a1a, #fdfdfd);
+      background-color: #fdfdfd;
+      background-color: light-dark(#fdfdfd, #1a1a1a);
+      color-scheme: light dark;
+    }
+    body {
+      margin: 0 auto;
+      max-width: 36em;
+      padding-left: 50px;
+      padding-right: 50px;
+      padding-top: 50px;
+      padding-bottom: 50px;
+      hyphens: auto;
+      overflow-wrap: break-word;
+      text-rendering: optimizeLegibility;
+      font-kerning: normal;
+    }
+    @media (max-width: 600px) {
+      body {
+        font-size: 0.9em;
+        padding: 12px;
+      }
+      h1 {
+        font-size: 1.8em;
+      }
+    }
+    p {
+      margin: 1em 0;
+    }
+    a, a:visited {
+      color: inherit;
+    }
+    img {
+      max-width: 100%;
+    }
+    svg {
+      height: auto;
+      max-width: 100%;
+    }
+    h1, h2, h3, h4, h5, h6 {
+      margin-top: 1.4em;
+    }
+    h5, h6 {
+      font-size: 1em;
+      font-style: italic;
+    }
+    h6 {
+      font-weight: normal;
+    }
+    ol, ul {
+      padding-left: 1.7em;
+      margin-top: 1em;
+    }
+    li > ol, li > ul {
+      margin-top: 0;
+    }
+    blockquote {
+      margin: 1em 0 1em 1.7em;
+      padding-left: 1em;
+      border-left: 2px solid;
+      border-color: #e6e6e6;
+      border-color: light-dark(#e6e6e6, #4c4c4c);
+      color: #606060;
+      color: light-dark(#606060, #b6b6b6);
+    }
+    code {
+      white-space: pre-wrap;
+      font-family: Menlo, Monaco, Consolas, 'Lucida Console', monospace;
+      font-size: 85%;
+      margin: 0;
+      hyphens: manual;
+    }
+    pre {
+      margin: 1em 0;
+      overflow: auto;
+    }
+    pre code {
+      padding: 0;
+      overflow: visible;
+      overflow-wrap: normal;
+    }
+    .sourceCode {
+     background-color: transparent;
+     overflow: visible;
+    }
+    hr {
+      border: none;
+      border-top: 1px solid currentColor;
+      height: 1px;
+      margin: 1em 0;
+    }
+    table {
+      margin: 1em 0;
+      border-collapse: collapse;
+      width: 100%;
+      overflow-x: auto;
+      display: block;
+      font-variant-numeric: lining-nums tabular-nums;
+    }
+    table caption {
+      margin-bottom: 0.75em;
+    }
+    tbody {
+      margin-top: 0.5em;
+      border-top: 1px solid currentColor;
+      border-bottom: 1px solid currentColor;
+    }
+    th {
+      border-top: 1px solid currentColor;
+      padding: 0.25em 0.5em 0.25em 0.5em;
+    }
+    td {
+      padding: 0.125em 0.5em 0.25em 0.5em;
+    }
+    header {
+      margin-bottom: 4em;
+      text-align: center;
+    }
+    #TOC li {
+      list-style: none;
+    }
+    #TOC ul {
+      padding-left: 1.3em;
+    }
+    #TOC > ul {
+      padding-left: 0;
+    }
+    #TOC a:not(:hover) {
+      text-decoration: none;
+    }
+    span.smallcaps{font-variant: small-caps;}
+    em, em em em, em em em em em {
+      font-style: italic;
+    }
+    em em, em em em em {
+      font-style: normal;
+    }
+    div.columns{display: flex; gap: 1.5em;}
+    div.column{flex: auto;}
+    @media screen {
+    div.columns{gap: min(4vw, 1.5em);}
+    div.column{overflow-x: auto;}
+    }
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    /* The extra [class] is a hack that increases specificity enough to
+       override a similar rule in reveal.js */
+    ul.task-list[class]{list-style: none;}
+    ul.task-list li input[type="checkbox"] {
+      font-size: inherit;
+      width: 0.8em;
+      margin: 0 0.8em 0.2em -1.6em;
+      vertical-align: middle;
+    }
+    @media print {
+      html {
+        color-scheme: light only;
+      }
+      html, body, pre, code {
+        background-color: transparent;
+      }
+      body, a, a:visited, blockquote {
+        color: black;
+      }
+      pre, code {
+        padding: 0;
+      }
+      p, h2, h3 {
+        orphans: 3;
+        widows: 3;
+      }
+      h2, h3, h4 {
+        page-break-after: avoid;
+      }
+    }  </style>
+</head>
+<body>
+<header id="title-block-header">
+<h1 class="title">Week 11 - Integration and Acceptance Criteria
+Report</h1>
+</header>
+<h1 id="meesho-supply-chain-analytics">MEESHO SUPPLY CHAIN
+ANALYTICS</h1>
+<h2 id="week-11-integration-and-client-acceptance-criteria-review">Week
+11 – Integration and Client Acceptance Criteria Review</h2>
+<hr />
+<p><strong>Prepared by:</strong> Praveen Kumar M.<br />
+<strong>Role:</strong> Data Analyst Intern<br />
+<strong>Organization:</strong> Cynaris Solutions Pvt. Ltd.<br />
+<strong>Project:</strong> Meesho Supply Chain – Supplier Performance
+Analytics<br />
+<strong>Reporting Date:</strong> 26 December 2026<br />
+<strong>Project Stage:</strong> Integration, Validation and Gap
+Closure<br />
+<strong>Document Version:</strong> 1.0<br />
+<strong>Review Status:</strong> Internal Validation Completed – Mentor
+Review Pending</p>
+<hr />
+<h1 id="executive-summary">1. Executive Summary</h1>
+<p>The Week 11 milestone integrates the analytical, technical, and
+business deliverables developed throughout the Meesho Supply Chain
+Analytics project.</p>
+<p>The primary objective is to evaluate the completed solution against
+the defined client acceptance criteria, identify remaining gaps,
+strengthen supporting evidence, and prepare the deliverables for mentor
+and stakeholder review.</p>
+<p>The integrated solution includes:</p>
+<ul>
+<li>Data profiling and quality assessment.</li>
+<li>Data cleaning and transformation.</li>
+<li>Supplier performance analytics.</li>
+<li>OTIF and operational KPI calculations.</li>
+<li>Supplier segmentation and tier classification.</li>
+<li>Interactive Power BI dashboards.</li>
+<li>Automated analytical reporting.</li>
+<li>Statistical and machine learning-based anomaly detection.</li>
+<li>Business recommendations and stakeholder documentation.</li>
+<li>Acceptance criteria validation and performance benchmarking.</li>
+</ul>
+<p>Five client acceptance criteria were reviewed.</p>
+<table>
+<thead>
+<tr>
+<th>Acceptance Status</th>
+<th style="text-align: right;">Count</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Total Criteria</td>
+<td style="text-align: right;">5</td>
+</tr>
+<tr>
+<td>Met</td>
+<td style="text-align: right;">4</td>
+</tr>
+<tr>
+<td>Partly Met</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>Not Met</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Fully Met Percentage</td>
+<td style="text-align: right;">80%</td>
+</tr>
+</tbody>
+</table>
+<p>The dashboard successfully completed warm visual refreshes in 0.562
+seconds for the Overview page and 0.230 seconds for the Detailed
+Analysis page.</p>
+<p>Both measurements are below the five-second threshold. However,
+initial report opening and online loading have not been fully
+validated.</p>
+<p>Formal client acceptance remains pending.</p>
+<h1 id="week-11-objectives">2. Week 11 Objectives</h1>
+<p>The objectives of this milestone are:</p>
+<ol type="1">
+<li>Integrate the existing project deliverables.</li>
+<li>Revalidate the original source datasets.</li>
+<li>Recalculate and verify the core business KPIs.</li>
+<li>Review all five client acceptance criteria.</li>
+<li>Build a criterion-to-evidence traceability table.</li>
+<li>Identify and address important deliverable gaps.</li>
+<li>Strengthen dashboard performance evidence.</li>
+<li>Prepare updated deliverables for mentor review.</li>
+</ol>
+<h1 id="integrated-solution-architecture">3. Integrated Solution
+Architecture</h1>
+<p>The project follows an end-to-end analytical workflow.</p>
+<p><strong>Source Data</strong></p>
+<ul>
+<li>Bus Routes Dataset.</li>
+<li>Journey Records Dataset.</li>
+<li>Monthly Supplier Summary Dataset.</li>
+</ul>
+<p><strong>Data Processing</strong></p>
+<ul>
+<li>Python and Pandas.</li>
+<li>Schema validation.</li>
+<li>Missing-value and duplicate checks.</li>
+<li>Date transformation.</li>
+<li>Lead-time correction.</li>
+<li>OTIF recalculation.</li>
+</ul>
+<p><strong>Analytical Layer</strong></p>
+<ul>
+<li>Supplier-level KPI calculations.</li>
+<li>Category-level performance analysis.</li>
+<li>Monthly performance trends.</li>
+<li>Supplier tier classification.</li>
+<li>Anomaly detection.</li>
+<li>Business insight generation.</li>
+</ul>
+<p><strong>Presentation Layer</strong></p>
+<ul>
+<li>Interactive Power BI dashboards.</li>
+<li>Supplier performance scorecards.</li>
+<li>Conditional OTIF alerts.</li>
+<li>Automated analytical reports.</li>
+<li>PDF documentation.</li>
+</ul>
+<p><strong>Validation Layer</strong></p>
+<ul>
+<li>Manual OTIF verification.</li>
+<li>KPI reconciliation.</li>
+<li>Dashboard functional testing.</li>
+<li>Performance Analyzer evidence.</li>
+<li>Supplier tier boundary testing.</li>
+<li>Acceptance criteria traceability.</li>
+</ul>
+<h1 id="deliverable-integration-review">4. Deliverable Integration
+Review</h1>
+<p>An initial inventory was conducted to assess the availability of
+existing project deliverables.</p>
+<table>
+<thead>
+<tr>
+<th>Inventory Metric</th>
+<th style="text-align: right;">Result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Total Files Identified</td>
+<td style="text-align: right;">82</td>
+</tr>
+<tr>
+<td>Available Non-empty Files</td>
+<td style="text-align: right;">81</td>
+</tr>
+<tr>
+<td>Empty Files</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>Required Folder Validation</td>
+<td style="text-align: right;">6/6 PASS</td>
+</tr>
+</tbody>
+</table>
+<p>The empty file identified was:</p>
+<p><code>Documentation/Week_9_Revision_Report.md</code></p>
+<p>The Week 9 milestone has already received approval. The empty
+revision document is retained as an optional documentation improvement
+rather than a mandatory Week 11 acceptance requirement.</p>
+<p>Relevant Week 9 revisions and outstanding limitations are
+consolidated within this report.</p>
+<h1 id="source-data-revalidation">5. Source Data Revalidation</h1>
+<p>All three original source datasets were revalidated.</p>
+<table>
+<colgroup>
+<col style="width: 40%" />
+<col style="width: 6%" />
+<col style="width: 11%" />
+<col style="width: 23%" />
+<col style="width: 16%" />
+</colgroup>
+<thead>
+<tr>
+<th>Dataset</th>
+<th style="text-align: right;">Rows</th>
+<th style="text-align: right;">Columns</th>
+<th style="text-align: right;">Missing Values</th>
+<th style="text-align: right;">Duplicates</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Bus Routes</td>
+<td style="text-align: right;">20</td>
+<td style="text-align: right;">8</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Journey Records</td>
+<td style="text-align: right;">110</td>
+<td style="text-align: right;">17</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Monthly Supplier Summary</td>
+<td style="text-align: right;">90</td>
+<td style="text-align: right;">12</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Source Dataset Validation: 3/3 PASS</strong></p>
+<p>The original source CSV files were retained without modification.</p>
+<p>The journey records cover 18 calendar months from April 2025 to
+September 2026.</p>
+<p>Two stored lead-time inconsistencies were corrected within the
+analytical processing layer.</p>
+<p>The processed dataset contains 110 records and 21 columns.</p>
+<p>The monthly summary covers only five of the ten journey-record
+suppliers. Cross-source differences in coverage and aggregation remain
+documented limitations.</p>
+<h1 id="integrated-business-kpi-validation">6. Integrated Business KPI
+Validation</h1>
+<p>The core business metrics were recalculated from the journey
+records.</p>
+<table>
+<thead>
+<tr>
+<th>Business KPI</th>
+<th style="text-align: right;">Validated Result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Total Orders</td>
+<td style="text-align: right;">110</td>
+</tr>
+<tr>
+<td>Total Suppliers</td>
+<td style="text-align: right;">10</td>
+</tr>
+<tr>
+<td>Successful OTIF Orders</td>
+<td style="text-align: right;">77</td>
+</tr>
+<tr>
+<td>Failed OTIF Orders</td>
+<td style="text-align: right;">33</td>
+</tr>
+<tr>
+<td>Overall OTIF Rate</td>
+<td style="text-align: right;">70.00%</td>
+</tr>
+<tr>
+<td>OTIF Target</td>
+<td style="text-align: right;">85.00%</td>
+</tr>
+<tr>
+<td>OTIF Performance Gap</td>
+<td style="text-align: right;">-15 percentage points</td>
+</tr>
+<tr>
+<td>Average Defect Rate</td>
+<td style="text-align: right;">0.56%</td>
+</tr>
+<tr>
+<td>Corrected Average Lead Time</td>
+<td style="text-align: right;">1.89 days</td>
+</tr>
+<tr>
+<td>Average Signed Variance</td>
+<td style="text-align: right;">0.34 days</td>
+</tr>
+<tr>
+<td>Reporting Coverage</td>
+<td style="text-align: right;">18 months</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Integrated KPI Validation: 9/9 PASS</strong></p>
+<p>The average signed variance represents the difference between actual
+and committed delivery dates.</p>
+<p>Negative values indicate early deliveries, zero indicates delivery on
+the committed date, and positive values indicate delayed deliveries.</p>
+<h1 id="client-acceptance-criteria-matrix">7. Client Acceptance Criteria
+Matrix</h1>
+<table>
+<colgroup>
+<col style="width: 3%" />
+<col style="width: 34%" />
+<col style="width: 51%" />
+<col style="width: 9%" />
+</colgroup>
+<thead>
+<tr>
+<th>ID</th>
+<th>Acceptance Criterion</th>
+<th>Supporting Evidence</th>
+<th>Status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>AC01</td>
+<td>OTIF verified on three manual samples</td>
+<td>Three purchase orders independently recalculated</td>
+<td>MET</td>
+</tr>
+<tr>
+<td>AC02</td>
+<td>Dashboard loads in under five seconds</td>
+<td>Warm refresh: 0.562 s and 0.230 s; 20/20 visuals passed</td>
+<td>PARTLY MET</td>
+</tr>
+<tr>
+<td>AC03</td>
+<td>Three-level drill-down working</td>
+<td>Supplier, Category and Month hierarchy tested</td>
+<td>MET</td>
+</tr>
+<tr>
+<td>AC04</td>
+<td>OTIF alert threshold below 85%</td>
+<td>Conditional formatting and dynamic alert title verified</td>
+<td>MET</td>
+</tr>
+<tr>
+<td>AC05</td>
+<td>Supplier tiering A/B/C documented</td>
+<td>Ten suppliers classified; 19/19 checks passed</td>
+<td>MET</td>
+</tr>
+</tbody>
+</table>
+<p>The acceptance matrix represents internal project validation and does
+not constitute formal client approval.</p>
+<h1 id="ac01-manual-otif-verification">8. AC01 – Manual OTIF
+Verification</h1>
+<p>OTIF measures whether an order was delivered both on time and in
+full.</p>
+<p>An order is classified as successful when:</p>
+<ul>
+<li>Actual delivery date is on or before the committed delivery
+date.</li>
+<li>Delivered quantity is greater than or equal to the ordered
+quantity.</li>
+</ul>
+<h2 id="manual-sample-results">8.1 Manual Sample Results</h2>
+<table>
+<colgroup>
+<col style="width: 22%" />
+<col style="width: 12%" />
+<col style="width: 11%" />
+<col style="width: 11%" />
+<col style="width: 17%" />
+<col style="width: 24%" />
+</colgroup>
+<thead>
+<tr>
+<th>Purchase Order</th>
+<th>Supplier</th>
+<th style="text-align: right;">On Time</th>
+<th style="text-align: right;">In Full</th>
+<th style="text-align: right;">Manual OTIF</th>
+<th style="text-align: right;">Calculated OTIF</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>PO-2025-0001</td>
+<td>S001</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>PO-2025-0002</td>
+<td>S002</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>PO-2025-0008</td>
+<td>S008</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+</tr>
+</tbody>
+</table>
+<p>All three manually calculated OTIF results matched the calculated and
+stored OTIF values.</p>
+<p><strong>Validation Result: 3/3 PASS</strong></p>
+<p><strong>Acceptance Status: MET</strong></p>
+<h1 id="ac02-dashboard-performance-validation">9. AC02 – Dashboard
+Performance Validation</h1>
+<p>Dashboard performance was assessed using the Power BI Desktop
+Performance Analyzer.</p>
+<p>Two performance recordings were exported as JSON files.</p>
+<h2 id="performance-evidence-inventory">9.1 Performance Evidence
+Inventory</h2>
+<table>
+<thead>
+<tr>
+<th>Page</th>
+<th style="text-align: right;">Recorded Events</th>
+<th style="text-align: right;">Completed Visuals</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Overview</td>
+<td style="text-align: right;">189</td>
+<td style="text-align: right;">15</td>
+</tr>
+<tr>
+<td>Detailed Analysis</td>
+<td style="text-align: right;">52</td>
+<td style="text-align: right;">5</td>
+</tr>
+<tr>
+<td>Total</td>
+<td style="text-align: right;">241</td>
+<td style="text-align: right;">20</td>
+</tr>
+</tbody>
+</table>
+<h2 id="measurement-methodology">9.2 Measurement Methodology</h2>
+<p>The actual refresh action was identified using the event source
+label:</p>
+<p><code>UserAction_Refresh</code></p>
+<p>Visual completion timestamps were obtained from:</p>
+<p><code>Visual Container Lifecycle</code></p>
+<p>Page-level visual refresh duration was calculated as:</p>
+<p><strong>Last Visual Completion Timestamp - Refresh Start
+Timestamp</strong></p>
+<p>Individual visual durations were not added together because visual
+execution may overlap.</p>
+<h2 id="performance-results">9.3 Performance Results</h2>
+<table>
+<thead>
+<tr>
+<th>Metric</th>
+<th style="text-align: right;">Overview</th>
+<th style="text-align: right;">Detailed Analysis</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Expected Visuals</td>
+<td style="text-align: right;">15</td>
+<td style="text-align: right;">5</td>
+</tr>
+<tr>
+<td>Completed Visuals</td>
+<td style="text-align: right;">15</td>
+<td style="text-align: right;">5</td>
+</tr>
+<tr>
+<td>Unique Visuals</td>
+<td style="text-align: right;">15</td>
+<td style="text-align: right;">5</td>
+</tr>
+<tr>
+<td>Maximum Visual Duration</td>
+<td style="text-align: right;">484 ms</td>
+<td style="text-align: right;">206 ms</td>
+</tr>
+<tr>
+<td>Page Refresh Duration</td>
+<td style="text-align: right;">562 ms</td>
+<td style="text-align: right;">230 ms</td>
+</tr>
+<tr>
+<td>Page Refresh Duration in Seconds</td>
+<td style="text-align: right;">0.562</td>
+<td style="text-align: right;">0.230</td>
+</tr>
+<tr>
+<td>Target</td>
+<td style="text-align: right;">Below 5 s</td>
+<td style="text-align: right;">Below 5 s</td>
+</tr>
+<tr>
+<td>Refresh Validation</td>
+<td style="text-align: right;">PASS</td>
+<td style="text-align: right;">PASS</td>
+</tr>
+</tbody>
+</table>
+<p>The Overview page refresh duration was 88.76% below the five-second
+threshold.</p>
+<p>The Detailed Analysis page refresh duration was 95.40% below the
+five-second threshold.</p>
+<h2 id="validation-summary">9.4 Validation Summary</h2>
+<ul>
+<li>Individual Visual Validation: 20/20 PASS.</li>
+<li>Page Refresh Validation: 2/2 PASS.</li>
+<li>Warm Refresh Performance Target: MET.</li>
+</ul>
+<h2 id="measurement-limitations">9.5 Measurement Limitations</h2>
+<p>The measurements represent warm visual refreshes within an existing
+Power BI Desktop session.</p>
+<p>They do not represent:</p>
+<ul>
+<li>Initial Power BI application startup.</li>
+<li>Cold report opening time.</li>
+<li>Online Power BI Service loading.</li>
+<li>Performance under concurrent user activity.</li>
+<li>Production-scale network conditions.</li>
+</ul>
+<p>The results represent one recorded refresh per page. Performance was
+measured before the final presentation-only column heading
+correction.</p>
+<p>Additional repeated loading tests and mentor confirmation are
+recommended.</p>
+<p><strong>Acceptance Status: PARTLY MET</strong></p>
+<h1 id="ac03-three-level-drill-down-validation">10. AC03 – Three-Level
+Drill-Down Validation</h1>
+<p>The supplier performance dashboard contains the following
+hierarchy:</p>
+<ol type="1">
+<li>Supplier ID.</li>
+<li>Product Category.</li>
+<li>Year and Month.</li>
+</ol>
+<h2 id="functional-validation">10.1 Functional Validation</h2>
+<table>
+<thead>
+<tr>
+<th>Test</th>
+<th>Observed Result</th>
+<th>Status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Supplier Level</td>
+<td>S001 selected</td>
+<td>PASS</td>
+</tr>
+<tr>
+<td>Category Level</td>
+<td>Electronics displayed</td>
+<td>PASS</td>
+</tr>
+<tr>
+<td>Month Level</td>
+<td>Monthly performance displayed</td>
+<td>PASS</td>
+</tr>
+<tr>
+<td>Drill-up</td>
+<td>Returned through hierarchy</td>
+<td>PASS</td>
+</tr>
+<tr>
+<td>Reset Validation</td>
+<td>Original dashboard KPIs restored</td>
+<td>PASS</td>
+</tr>
+</tbody>
+</table>
+<p>The hierarchy was manually tested within Power BI Desktop.</p>
+<p>The dashboard returned to its original unfiltered state after
+drill-up and reset.</p>
+<p><strong>Acceptance Status: MET</strong></p>
+<h1 id="ac04-otif-alert-threshold-validation">11. AC04 – OTIF Alert
+Threshold Validation</h1>
+<p>The dashboard uses an OTIF target of 85%.</p>
+<h2 id="alert-rules">11.1 Alert Rules</h2>
+<table>
+<thead>
+<tr>
+<th>OTIF Condition</th>
+<th>Alert Colour</th>
+<th>Status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Below 85%</td>
+<td>Red</td>
+<td>Below Target</td>
+</tr>
+<tr>
+<td>At or above 85%</td>
+<td>Green</td>
+<td>Target Met</td>
+</tr>
+</tbody>
+</table>
+<p>The conditional formatting rules are supported by a dynamic alert
+title.</p>
+<h2 id="runtime-validation">11.2 Runtime Validation</h2>
+<table>
+<thead>
+<tr>
+<th>Test Case</th>
+<th style="text-align: right;">OTIF Rate</th>
+<th>Expected Alert</th>
+<th>Result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Overall Performance</td>
+<td style="text-align: right;">70.00%</td>
+<td>Red</td>
+<td>PASS</td>
+</tr>
+<tr>
+<td>Supplier S001</td>
+<td style="text-align: right;">84.21%</td>
+<td>Red</td>
+<td>PASS</td>
+</tr>
+<tr>
+<td>Supplier S004</td>
+<td style="text-align: right;">94.74%</td>
+<td>Green</td>
+<td>PASS</td>
+</tr>
+</tbody>
+</table>
+<p>The alert responds to supplier filter selections.</p>
+<p>The configured rules assign the exact 85% threshold to the target-met
+category.</p>
+<p>The implemented functionality is a visual dashboard alert.</p>
+<p>Automated email notifications and scheduled external alert delivery
+have not been implemented.</p>
+<p><strong>Acceptance Status: MET</strong></p>
+<h1 id="ac05-supplier-tiering-validation">12. AC05 – Supplier Tiering
+Validation</h1>
+<p>Supplier tiers are assigned according to the calculated
+supplier-level OTIF rate.</p>
+<h2 id="classification-rules">12.1 Classification Rules</h2>
+<table>
+<thead>
+<tr>
+<th>Tier</th>
+<th>OTIF Threshold</th>
+<th>Interpretation</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A</td>
+<td>At least 85%</td>
+<td>High Performing</td>
+</tr>
+<tr>
+<td>B</td>
+<td>At least 70% but below 85%</td>
+<td>Improvement Required</td>
+</tr>
+<tr>
+<td>C</td>
+<td>Below 70%</td>
+<td>High Priority</td>
+</tr>
+</tbody>
+</table>
+<h2 id="supplier-classification-results">12.2 Supplier Classification
+Results</h2>
+<table>
+<thead>
+<tr>
+<th>Supplier</th>
+<th style="text-align: right;">Orders</th>
+<th style="text-align: right;">OTIF</th>
+<th>Tier</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>S001</td>
+<td style="text-align: right;">19</td>
+<td style="text-align: right;">84.21%</td>
+<td>B</td>
+</tr>
+<tr>
+<td>S002</td>
+<td style="text-align: right;">19</td>
+<td style="text-align: right;">63.16%</td>
+<td>C</td>
+</tr>
+<tr>
+<td>S003</td>
+<td style="text-align: right;">19</td>
+<td style="text-align: right;">57.89%</td>
+<td>C</td>
+</tr>
+<tr>
+<td>S004</td>
+<td style="text-align: right;">19</td>
+<td style="text-align: right;">94.74%</td>
+<td>A</td>
+</tr>
+<tr>
+<td>S005</td>
+<td style="text-align: right;">19</td>
+<td style="text-align: right;">52.63%</td>
+<td>C</td>
+</tr>
+<tr>
+<td>S006</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">100.00%</td>
+<td>A</td>
+</tr>
+<tr>
+<td>S007</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">33.33%</td>
+<td>C</td>
+</tr>
+<tr>
+<td>S008</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">0.00%</td>
+<td>C</td>
+</tr>
+<tr>
+<td>S009</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">100.00%</td>
+<td>A</td>
+</tr>
+<tr>
+<td>S010</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">100.00%</td>
+<td>A</td>
+</tr>
+</tbody>
+</table>
+<h2 id="tier-distribution">12.3 Tier Distribution</h2>
+<table>
+<thead>
+<tr>
+<th>Tier</th>
+<th style="text-align: right;">Suppliers</th>
+<th style="text-align: right;">Percentage</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">40%</td>
+</tr>
+<tr>
+<td>B</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">10%</td>
+</tr>
+<tr>
+<td>C</td>
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">50%</td>
+</tr>
+<tr>
+<td>Total</td>
+<td style="text-align: right;">10</td>
+<td style="text-align: right;">100%</td>
+</tr>
+</tbody>
+</table>
+<h2 id="boundary-validation">12.4 Boundary Validation</h2>
+<table>
+<thead>
+<tr>
+<th>Test OTIF</th>
+<th>Expected Tier</th>
+<th>Actual Tier</th>
+<th>Status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0.00%</td>
+<td>C</td>
+<td>C</td>
+<td>PASS</td>
+</tr>
+<tr>
+<td>69.99%</td>
+<td>C</td>
+<td>C</td>
+<td>PASS</td>
+</tr>
+<tr>
+<td>70.00%</td>
+<td>B</td>
+<td>B</td>
+<td>PASS</td>
+</tr>
+<tr>
+<td>84.99%</td>
+<td>B</td>
+<td>B</td>
+<td>PASS</td>
+</tr>
+<tr>
+<td>85.00%</td>
+<td>A</td>
+<td>A</td>
+<td>PASS</td>
+</tr>
+<tr>
+<td>100.00%</td>
+<td>A</td>
+<td>A</td>
+<td>PASS</td>
+</tr>
+</tbody>
+</table>
+<h2 id="validation-scorecard">12.5 Validation Scorecard</h2>
+<table>
+<thead>
+<tr>
+<th>Validation Category</th>
+<th>Result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Supplier Classification</td>
+<td>10/10 PASS</td>
+</tr>
+<tr>
+<td>Tier Distribution</td>
+<td>3/3 PASS</td>
+</tr>
+<tr>
+<td>Synthetic Boundary Tests</td>
+<td>6/6 PASS</td>
+</tr>
+<tr>
+<td>Total</td>
+<td>19/19 PASS</td>
+</tr>
+</tbody>
+</table>
+<p>Five suppliers have only three recorded orders each.</p>
+<p>Their tier classifications are mathematically correct but should be
+interpreted cautiously because of the limited sample size.</p>
+<p><strong>Acceptance Status: MET</strong></p>
+<h1 id="gap-closure-and-deliverable-improvements">13. Gap Closure and
+Deliverable Improvements</h1>
+<p>The integration review identified opportunities to strengthen the
+existing solution.</p>
+<table>
+<colgroup>
+<col style="width: 35%" />
+<col style="width: 52%" />
+<col style="width: 11%" />
+</colgroup>
+<thead>
+<tr>
+<th>Gap</th>
+<th>Corrective Action</th>
+<th>Status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Limited page-level performance evidence</td>
+<td>Calculated refresh durations from JSON timestamps</td>
+<td>PARTLY CLOSED</td>
+</tr>
+<tr>
+<td>Inconsistent variance terminology</td>
+<td>Standardized both dashboard pages to Avg. Variance (Days)</td>
+<td>CLOSED</td>
+</tr>
+<tr>
+<td>Outdated dashboard PDF</td>
+<td>Exported updated v2 dashboard PDF</td>
+<td>CLOSED</td>
+</tr>
+<tr>
+<td>Empty Week 9 revision document</td>
+<td>Consolidated relevant revisions in this report</td>
+<td>OPTIONAL</td>
+</tr>
+<tr>
+<td>Online dashboard publishing</td>
+<td>Documented account-access blocker and requested guidance</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>Independent peer review</td>
+<td>Requested guidance; independent review not confirmed</td>
+<td>PENDING</td>
+</tr>
+</tbody>
+</table>
+<h2 id="dashboard-terminology-correction">13.1 Dashboard Terminology
+Correction</h2>
+<p>The Detailed Analysis scorecard previously used the heading:</p>
+<p><strong>Avg. Delay (Days)</strong></p>
+<p>The heading was corrected to:</p>
+<p><strong>Avg. Variance (Days)</strong></p>
+<p>This terminology accurately reflects the signed difference between
+actual and committed delivery dates.</p>
+<p>The Overview page was verified to use the correct terminology.</p>
+<p>No underlying KPI calculation or DAX measure was changed during the
+presentation correction.</p>
+<p>The overall variance remained 0.34 days, and supplier S010 retained
+its negative variance of -0.33 days.</p>
+<h2 id="updated-dashboard-deliverables">13.2 Updated Dashboard
+Deliverables</h2>
+<p>The following files were updated:</p>
+<ul>
+<li>Supplier_Performance_Dashboard_v2.pbix</li>
+<li>Supplier_Performance_Dashboard_v2.pdf</li>
+</ul>
+<p>The original version-one dashboard files were preserved.</p>
+<h1 id="consolidated-validation-scorecard">14. Consolidated Validation
+Scorecard</h1>
+<table>
+<thead>
+<tr>
+<th>Validation Activity</th>
+<th>Result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Project Folder Validation</td>
+<td>6/6 PASS</td>
+</tr>
+<tr>
+<td>Source Dataset Validation</td>
+<td>3/3 PASS</td>
+</tr>
+<tr>
+<td>Integrated KPI Validation</td>
+<td>9/9 PASS</td>
+</tr>
+<tr>
+<td>Manual OTIF Verification</td>
+<td>3/3 PASS</td>
+</tr>
+<tr>
+<td>Individual Visual Performance</td>
+<td>20/20 PASS</td>
+</tr>
+<tr>
+<td>Page Refresh Performance</td>
+<td>2/2 PASS</td>
+</tr>
+<tr>
+<td>Supplier Tiering Validation</td>
+<td>19/19 PASS</td>
+</tr>
+<tr>
+<td>Supplier Tiering Evidence Export</td>
+<td>3/3 PASS</td>
+</tr>
+<tr>
+<td>Acceptance Criteria Evidence Export</td>
+<td>2/2 PASS</td>
+</tr>
+<tr>
+<td>Performance Evidence Export</td>
+<td>2/2 PASS</td>
+</tr>
+</tbody>
+</table>
+<p>These results represent individual validation activities and
+supporting export checks.</p>
+<p>They do not represent a formal client acceptance score or independent
+certification.</p>
+<h1 id="week-11-evidence-register">15. Week 11 Evidence Register</h1>
+<p>The following supporting files are stored in:</p>
+<p><code>Documentation/Week_11_Evidence</code></p>
+<table>
+<colgroup>
+<col style="width: 3%" />
+<col style="width: 46%" />
+<col style="width: 50%" />
+</colgroup>
+<thead>
+<tr>
+<th>ID</th>
+<th>Evidence File</th>
+<th>Purpose</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>E01</td>
+<td>01_Overview_Performance.json</td>
+<td>Raw Overview performance events</td>
+</tr>
+<tr>
+<td>E02</td>
+<td>02_Detailed_Analysis_Performance.json</td>
+<td>Raw Detailed Analysis performance events</td>
+</tr>
+<tr>
+<td>E03</td>
+<td>03_Supplier_Tiering_Validation.csv</td>
+<td>Supplier classification verification</td>
+</tr>
+<tr>
+<td>E04</td>
+<td>04_Tier_Distribution_Validation.csv</td>
+<td>Tier distribution verification</td>
+</tr>
+<tr>
+<td>E05</td>
+<td>05_Tier_Boundary_Validation.csv</td>
+<td>Classification boundary tests</td>
+</tr>
+<tr>
+<td>E06</td>
+<td>06_Client_Acceptance_Criteria.csv</td>
+<td>Initial acceptance criteria matrix</td>
+</tr>
+<tr>
+<td>E07</td>
+<td>07_Acceptance_Status_Summary.csv</td>
+<td>Acceptance status summary</td>
+</tr>
+<tr>
+<td>E08</td>
+<td>08_Page_Refresh_Performance.csv</td>
+<td>Page-level refresh measurements</td>
+</tr>
+<tr>
+<td>E09</td>
+<td>09_Individual_Visual_Performance.csv</td>
+<td>Individual visual timings</td>
+</tr>
+</tbody>
+</table>
+<p>The analytical notebook provides additional evidence for source
+validation, KPI recalculation, manual OTIF verification and tiering
+logic.</p>
+<p>The initial acceptance criteria CSV preserves the assessment recorded
+before the additional page-level performance analysis.</p>
+<h1 id="outstanding-dependencies-and-limitations">16. Outstanding
+Dependencies and Limitations</h1>
+<h2 id="online-dashboard-publishing">16.1 Online Dashboard
+Publishing</h2>
+<p>Power BI Service publishing requires access to an eligible
+organizational account.</p>
+<p>The available personal account was not accepted by the service.</p>
+<p>Mentor guidance previously indicated that submission could proceed
+without a work account.</p>
+<p>Further clarification regarding an authorized workspace or
+alternative publishing arrangement has been requested.</p>
+<p>Online dashboard publishing remains pending.</p>
+<h2 id="independent-peer-review">16.2 Independent Peer Review</h2>
+<p>Internal self-review and dashboard revisions have been completed.</p>
+<p>An independent peer heuristic review has not been confirmed.</p>
+<p>No independent reviewer approval is claimed.</p>
+<h2 id="performance-testing">16.3 Performance Testing</h2>
+<p>Warm dashboard refresh performance has been verified using recorded
+timestamps.</p>
+<p>Initial report opening and online performance require further
+validation.</p>
+<h2 id="dataset-limitations">16.4 Dataset Limitations</h2>
+<p>Five suppliers have limited order samples.</p>
+<p>The monthly summary dataset does not cover all suppliers in the
+journey records.</p>
+<p>The analytical findings should be interpreted within these coverage
+limitations.</p>
+<h2 id="formal-client-acceptance">16.5 Formal Client Acceptance</h2>
+<p>The acceptance criteria assessment represents an internal project
+review.</p>
+<p>Formal acceptance from the client business head has not been
+obtained.</p>
+<h1 id="business-findings-and-recommendations">17. Business Findings and
+Recommendations</h1>
+<p>The integrated analysis identifies an overall OTIF rate of 70%, which
+is 15 percentage points below the target.</p>
+<p>Five suppliers are classified as Tier C, and six suppliers fall below
+the 85% OTIF target.</p>
+<p>The recommended business priorities are:</p>
+<ol type="1">
+<li><p>Initiate corrective action plans for underperforming
+suppliers.</p></li>
+<li><p>Investigate recurring delivery delays, quantity shortfalls and
+quality issues.</p></li>
+<li><p>Prioritize high-confidence anomaly cases identified during Week
+10 analysis.</p></li>
+<li><p>Establish regular supplier performance monitoring using the
+validated dashboard.</p></li>
+<li><p>Improve source-data reconciliation and supplier
+coverage.</p></li>
+</ol>
+<p>These recommendations are proposed actions. Their operational impact
+has not yet been measured or confirmed by the client.</p>
+<h1 id="mentor-review-request">18. Mentor Review Request</h1>
+<p>The mentor is requested to review the integrated solution from the
+perspective of the client’s business head.</p>
+<p>The proposed review should assess:</p>
+<ul>
+<li>Accuracy and reliability of OTIF calculations.</li>
+<li>Clarity and usefulness of dashboard KPIs.</li>
+<li>Suitability of supplier performance classifications.</li>
+<li>Functionality of the three-level drill-down.</li>
+<li>Appropriateness of the OTIF alert threshold.</li>
+<li>Sufficiency of the recorded refresh evidence.</li>
+<li>Practical relevance of business recommendations.</li>
+<li>Acceptability of the remaining publishing and independent peer
+review dependencies.</li>
+</ul>
+<h2 id="review-decision">Review Decision</h2>
+<table>
+<thead>
+<tr>
+<th>Review Item</th>
+<th>Status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Mentor Review</td>
+<td>Pending</td>
+</tr>
+<tr>
+<td>Additional Feedback</td>
+<td>Pending</td>
+</tr>
+<tr>
+<td>Formal Client Acceptance</td>
+<td>Pending</td>
+</tr>
+</tbody>
+</table>
+<p>This section records the proposed review scope. It does not indicate
+that mentor approval has already been received.</p>
+<h1 id="final-acceptance-status">19. Final Acceptance Status</h1>
+<table>
+<thead>
+<tr>
+<th>Criterion</th>
+<th>Final Internal Status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>AC01 – Manual OTIF Verification</td>
+<td>MET</td>
+</tr>
+<tr>
+<td>AC02 – Dashboard Loading Performance</td>
+<td>PARTLY MET</td>
+</tr>
+<tr>
+<td>AC03 – Three-Level Drill-Down</td>
+<td>MET</td>
+</tr>
+<tr>
+<td>AC04 – OTIF Alert Threshold</td>
+<td>MET</td>
+</tr>
+<tr>
+<td>AC05 – Supplier Tiering</td>
+<td>MET</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Total Acceptance Criteria: 5</strong></p>
+<p><strong>Fully Met: 4</strong></p>
+<p><strong>Partly Met: 1</strong></p>
+<p><strong>Not Met: 0</strong></p>
+<p><strong>Fully Met Percentage: 80%</strong></p>
+<p>The solution is ready for mentor review, subject to the documented
+outstanding dependencies and measurement limitations.</p>
+<h1 id="conclusion">20. Conclusion</h1>
+<p>The Week 11 integration milestone consolidated the existing Meesho
+Supply Chain Analytics deliverables and established traceability between
+client requirements, analytical results and supporting evidence.</p>
+<p>Manual OTIF calculations, dashboard drill-down, visual alert
+thresholds and supplier tiering were successfully validated.</p>
+<p>Both dashboard pages demonstrated warm refresh performance below one
+second.</p>
+<p>Dashboard terminology was standardized, and the updated dashboard
+files were prepared.</p>
+<p>The remaining limitations concern initial dashboard loading, online
+publishing, independent peer review and formal acceptance.</p>
+<p>The integrated solution provides a validated foundation for the final
+project submission and stakeholder review.</p>
+<hr />
+<p><strong>Prepared by:</strong> Praveen Kumar M.<br />
+<strong>Designation:</strong> Data Analyst Intern<br />
+<strong>Organization:</strong> Cynaris Solutions Pvt. Ltd.<br />
+<strong>Date:</strong> 26 December 2026</p>
+<hr />
+<p><strong>End of Report</strong></p>
+</body>
+</html>

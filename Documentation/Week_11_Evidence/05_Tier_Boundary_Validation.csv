@@ -1,0 +1,7 @@
+OTIF_Percentage,Expected_Tier,Actual_Tier,Status
+0.0,C,C,PASS
+69.99,C,C,PASS
+70.0,B,B,PASS
+84.99,B,B,PASS
+85.0,A,A,PASS
+100.0,A,A,PASS

@@ -1,0 +1,4 @@
+Tier,Expected_Suppliers,Actual_Suppliers,Percentage,Status
+A,4,4,40.0,PASS
+B,1,1,10.0,PASS
+C,5,5,50.0,PASS
